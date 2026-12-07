@@ -1,0 +1,18 @@
+name: Feature Request / 功能建议
+description: Suggest a new gesture action, window layout, or workflow improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow Pain Point / 你想解决的效率痛点
+      placeholder: "Describe the macOS mouse/trackpad/window friction you want Glide to solve..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Action or Behavior / 期望的交互方式
+    validations:
+      required: false

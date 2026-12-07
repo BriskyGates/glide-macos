@@ -1,0 +1,28 @@
+name: Bug Report / 问题反馈
+description: Report a gesture, scroll, window snapping, or app compatibility issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Glide Version & macOS Version / 软件与系统版本
+      placeholder: "e.g. Glide v1.1.37, macOS 15.2 Sequoia (M3 Pro)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Mouse / Trackpad Model / 外接鼠标或触控板型号
+      placeholder: "e.g. Logitech MX Master 3S (Bluetooth) + MacBook Built-in Trackpad"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / 复现步骤与现象
+      placeholder: "1. Open Chrome...
+2. Draw right-click gesture...
+3. Expected vs actual behavior..."
+    validations:
+      required: true
