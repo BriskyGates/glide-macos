@@ -10,7 +10,7 @@
 
 Glide 在单一 Swift 6 原生事件管线内完成全部硬件分流与动作分发：
 
-| 核心能力 | 传统 Mac 装机四件套组合 | Glide 妙划 v1.1.41（四合一原生 Swift） |
+| 核心能力 | 传统 Mac 装机四件套组合 | Glide 妙划 v1.1.44（四合一原生 Swift） |
 | :--- | :--- | :--- |
 | **外接滚轮独立反向 & 平滑** | MOS / Scroll Reverser / Mac Mouse Fix | 硬件级分离（外接鼠标恢复传统方向，触控板保留自然手势）+ **120Hz 亚像素阻尼平滑** |
 | **全局鼠标 & 触控板手势** | MacGesture / WGestures / BTT | 8 向与多段折线轨迹（内置 `42+` 动作、毛玻璃轨迹 HUD、3 秒免打扰练习沙盒） |
@@ -18,7 +18,7 @@ Glide 在单一 Swift 6 原生事件管线内完成全部硬件分流与动作�
 | **鼠标侧键直驱 & 角落滚轮** | SensibleSideButtons / 300MB 官方驱动 | 免驱接管中键与侧键 3/4/5（前进/后退/按住划手势）+ 屏幕四角滚轮微调音量与亮度 |
 | **内存占用与空闲功耗** | 4–5 个后台进程共 ~250 MB+ | **单进程常驻 `25–50 MB` · 后台静置 CPU `< 0.1%`** |
 
-## 安装与原地升级（v1.1.41 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 安装与原地升级（v1.1.44 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
 ### 方式一：Homebrew Cask 安装
 
@@ -30,12 +30,12 @@ brew install --cask glide
 brew install --cask briskygates/tap/glide
 ```
 
-### 方式二：官网直链下载 DMG（Ed25519 签名清单校验）
+### 方式二：官网直链下载 DMG（Apple Developer ID 官方签名与公证（零拦截直装）· Ed25519 签名清单校验）
 
-- **Apple Silicon (M1 / M2 / M3 / M4) 原生版 — `6.8 MB`**：[`Glide_v1.1.41_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.41_arm64.dmg)
-  - SHA-256: `32da83e8012511985f44e212d06b3a77268892e685d9c77905ccb51def79a0df`
-- **Universal 通用版 (Intel & Apple Silicon) — `11.6 MB`**：[`Glide_v1.1.41_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.41_universal.dmg)
-  - SHA-256: `9e56c43d437aae8814a29f9da98797747132051573b2f0ebd343220bfb4dc80d`
+- **Apple Silicon (M1 / M2 / M3 / M4) 原生版 — `6.9 MB`**：[`Glide_v1.1.44_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_arm64.dmg)
+  - SHA-256: `48a373ae3bba149f86dfa51fc120d86afefba2398218b5e29d6a816fabbb7ee7`
+- **Universal 通用版 (Intel & Apple Silicon) — `11.8 MB`**：[`Glide_v1.1.44_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_universal.dmg)
+  - SHA-256: `c8480fd4c126077e0230bd6c144bb3729a5af1e9eb41deb194ebc1da57a88e2c`
 
 ### 方式三：终端一行命令安装 / 安全原地升级
 
@@ -61,7 +61,7 @@ curl -fsSL https://glide-ai.fun/install.sh | bash
 - **[Glide 妙划对比 MOS + Rectangle + AltTab + SensibleSideButtons 四件套实测](https://www.glide-ai.fun/vs/mos-rectangle-alttab/)**
 - **[WGestures / StrokeIt 老用户转 Mac 鼠标手势平替与 BetterTouchTool 对比](https://www.glide-ai.fun/vs/wgestures-bettertouchtool/)**
 - **[Glide 妙划对比 Mac Mouse Fix 深度横评：只改滚轮侧键还是四合一全能效率工具？](https://www.glide-ai.fun/vs/mac-mouse-fix/)**
-- **[完整历史版本更新日志（共 42 个公开版本 · 最新 v1.1.41）](https://www.glide-ai.fun/changelog/)**
+- **[完整历史版本更新日志（共 45 个公开版本 · 最新 v1.1.44）](https://www.glide-ai.fun/changelog/)**
 - **[100% 本地离线隐私架构说明与 14 天无理由退款政策](https://www.glide-ai.fun/privacy/)**
 
 ## 授权与免费额度说明

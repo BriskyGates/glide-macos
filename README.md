@@ -10,7 +10,7 @@ Most external-mouse and Windows-to-Mac power users end up running **MOS + Rectan
 
 Glide unifies all four pipelines inside **one native Swift 6 event loop**:
 
-| Capability | Traditional Multi-App Mac Stack | Glide v1.1.41 (4-in-1 Native Swift) |
+| Capability | Traditional Multi-App Mac Stack | Glide v1.1.44 (4-in-1 Native Swift) |
 | :--- | :--- | :--- |
 | **External Mouse Scroll Inversion** | MOS / Scroll Reverser / Mac Mouse Fix | Hardware-isolated wheel inversion (keeps MacBook Trackpad & Magic Mouse natural) + **120Hz subpixel damping** |
 | **Mouse & Trackpad Stroke Gestures** | MacGesture / WGestures / BetterTouchTool | 8-way & multi-stroke gestures (`42+` actions, live HUD, 3-second safe sandbox) |
@@ -18,7 +18,7 @@ Glide unifies all four pipelines inside **one native Swift 6 event loop**:
 | **Mouse Side Buttons (Button 3/4/5)** | SensibleSideButtons / Logi Options+ | Driverless Back/Forward mapping + hold-side-button stroke gestures + 4-corner wheel volume/brightness |
 | **Memory & Idle CPU Footprint** | ~250 MB+ across 4–5 processes | **`25–50 MB` total RAM · `< 0.1%` idle CPU** |
 
-## Quick Install (v1.1.41 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
+## Quick Install (v1.1.44 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
 
 ### Option 1: Homebrew Cask
 
@@ -30,12 +30,12 @@ brew install --cask glide
 brew install --cask briskygates/tap/glide
 ```
 
-### Option 2: Direct DMG Download (Ed25519 Cryptographically Signed Release Manifest + SHA-256 Checksum Verified)
+### Option 2: Direct DMG Download (Apple Developer ID Signed & Notarized (Gatekeeper zero-warning install) + Ed25519 Signed Manifest)
 
-- **Apple Silicon (M1 / M2 / M3 / M4) — `6.8 MB`**: [`Glide_v1.1.41_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.41_arm64.dmg)
-  - SHA-256: `32da83e8012511985f44e212d06b3a77268892e685d9c77905ccb51def79a0df`
-- **Universal Binary (Intel & Apple Silicon) — `11.6 MB`**: [`Glide_v1.1.41_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.41_universal.dmg)
-  - SHA-256: `9e56c43d437aae8814a29f9da98797747132051573b2f0ebd343220bfb4dc80d`
+- **Apple Silicon (M1 / M2 / M3 / M4) — `6.9 MB`**: [`Glide_v1.1.44_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_arm64.dmg)
+  - SHA-256: `48a373ae3bba149f86dfa51fc120d86afefba2398218b5e29d6a816fabbb7ee7`
+- **Universal Binary (Intel & Apple Silicon) — `11.8 MB`**: [`Glide_v1.1.44_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_universal.dmg)
+  - SHA-256: `c8480fd4c126077e0230bd6c144bb3729a5af1e9eb41deb194ebc1da57a88e2c`
 
 ### Option 3: One-Line Terminal Install / In-Place Upgrade
 
@@ -61,7 +61,7 @@ Run hardware & macOS input checks locally in your browser with zero uploads and 
 - **[Glide vs MOS + Rectangle + AltTab + SensibleSideButtons Benchmark](https://www.glide-ai.fun/en/vs/mos-rectangle-alttab/)** — Memory, latency, and `CGEventTap` conflict breakdown.
 - **[Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glide-ai.fun/en/vs/wgestures-bettertouchtool/)** — Keep your Windows right-click gesture muscle memory on macOS.
 - **[Glide vs Mac Mouse Fix (2026 Comparison)](https://www.glide-ai.fun/en/vs/mac-mouse-fix/)** — Smooth scroll + side buttons vs full 4-in-1 gestures, window snapping & Option+Tab switcher.
-- **[Full Changelog & Release Notes (42 Releases, Latest v1.1.41)](https://www.glide-ai.fun/en/changelog/)**
+- **[Full Changelog & Release Notes (45 Releases, Latest v1.1.44)](https://www.glide-ai.fun/en/changelog/)**
 - **[100% Local-First Privacy Architecture & 14-Day Refund Policy](https://www.glide-ai.fun/en/privacy/)**
 
 ## Pricing & Free Tier
