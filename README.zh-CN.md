@@ -1,71 +1,71 @@
 # Glide 妙划 — 官方版本发布与问题反馈仓
 
-[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**官方主页**](https://www.glide-ai.fun/) · [**在线试划手势沙盒**](https://www.glide-ai.fun/#playground) · [**免费鼠标在线体检**](https://www.glide-ai.fun/tools/mouse-test/)
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**简体中文官网**](https://www.glide-ai.fun/) · [**繁體中文官網**](https://www.glide-ai.fun/zh-tw/) · [**English Site**](https://www.glide-ai.fun/en/) · [**日本語公式**](https://www.glide-ai.fun/ja/)
 
-> **纯原生 Swift 6 打造（常驻内存 `25–50 MB`、空闲 CPU `< 0.1%`），用一个轻量进程彻底替代 4 款 Mac 常驻后台工具：** 8 向鼠标与触控板手势 + 外接鼠标滚轮独立反向 & 120Hz 平滑滚动 + 21 种窗口贴边/手势分屏 & 双栏切窗器 + 罗技/雷蛇鼠标免驱侧键。
+> **纯原生 macOS 轻量工具（常驻内存 `25–50 MB`、待机 CPU `< 0.1%`），用一个清爽软件替代 4 款后台工具：** 右键与触控板划线手势 + 外接鼠标滚轮独立反向与丝滑滚动 + 21 种拖边/手势分屏与免录屏 `⌥+Tab` 切窗器 + 告别 300MB+ 厂商驱动的滚轮按压与拇指前后侧键。
 
-## 为什么不再同时常驻 4 款独立软件？
+## 为什么不用再同时开着 4 个后台小工具？
 
-很多外接鼠标用户和 Windows 转 Mac 开发者开机要同时挂着 **MOS + Rectangle + AltTab + SensibleSideButtons（或 300MB+ 的 Logi Options+）**。多个软件在底层抢占 `CGEventTap` 输入监听钩子，不仅吃掉 **250 MB+** 常驻内存，还极易在合盖唤醒或高速滚轮时引发吞键与卡顿。
+很多外接显示器和普通鼠标的 Mac 用户，电脑里往往同时挂着 **滚轮反向软件 + 分屏工具 + 切窗器 + 侧键工具（或 300MB+ 的罗技/雷蛇驱动）**。多个软件同时在后台接管鼠标输入，不仅占掉 **250 MB+** 内存，还容易在电脑合盖休眠唤醒或快速拨动滚轮时出现卡顿与按键失灵。
 
-Glide 在单一 Swift 6 原生事件管线内完成全部硬件分流与动作分发：
+Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 
-| 核心能力 | 传统 Mac 装机四件套组合 | Glide 妙划 v1.1.44（四合一原生 Swift） |
+| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.45（四合一轻量原生） |
 | :--- | :--- | :--- |
-| **外接滚轮独立反向 & 平滑** | MOS / Scroll Reverser / Mac Mouse Fix | 硬件级分离（外接鼠标恢复传统方向，触控板保留自然手势）+ **120Hz 亚像素阻尼平滑** |
-| **全局鼠标 & 触控板手势** | MacGesture / WGestures / BTT | 8 向与多段折线轨迹（内置 `42+` 动作、毛玻璃轨迹 HUD、3 秒免打扰练习沙盒） |
-| **窗口分屏 & 智能切窗器** | Rectangle / Magnet + AltTab | 拖拽贴边 + 手势快速分屏（`21` 种布局）+ 9 窗口自动切换双栏主从预览 + 拼音首字母搜索 |
-| **鼠标侧键直驱 & 角落滚轮** | SensibleSideButtons / 300MB 官方驱动 | 免驱接管中键与侧键 3/4/5（前进/后退/按住划手势）+ 屏幕四角滚轮微调音量与亮度 |
-| **内存占用与空闲功耗** | 4–5 个后台进程共 ~250 MB+ | **单进程常驻 `25–50 MB` · 后台静置 CPU `< 0.1%`** |
+| **外接鼠标滚轮单独反向与丝滑** | MOS / Scroll Reverser / Mac Mouse Fix | 只改外接鼠标滚轮方向，绝不误伤触控板自然滚动（永久免费）+ **滚轮丝滑滚动（60Hz 普通外接屏与 120Hz 屏幕皆顺滑，Pro）** |
+| **鼠标右键与触控板划线手势** | MacGesture / WGestures / BTT | 8 向、斜向与画圈手势（内置 `42+` 常用动作、实时轨迹提示、**3 秒免打扰试划画板**，核心永久免费） |
+| **21 种窗口分屏与单窗口切换** | Rectangle / Magnet + AltTab | 拖到屏幕边缘或一划即分屏 + 兼容经典分屏快捷键（`21` 种布局，永久免费）+ 免屏幕录制权限 `⌥+Tab` 单窗口切换器（永久免费） |
+| **鼠标中键、前后侧键与四角调音亮** | SensibleSideButtons / 300MB+ 厂商驱动 | 直用滚轮按压（中键）与大拇指前后侧键（对应侧键 3/4/5，一键前进/后退或按住划线）+ 屏幕四角拨滚轮调音量亮度（Pro） |
+| **后台内存与静置功耗** | 4–5 个后台应用共 ~250 MB+ | **常驻 `25–50 MB` · 待机静置 CPU `< 0.1%`** |
 
-## 安装与原地升级（v1.1.44 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下载安装与原地升级（v1.1.45 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
-### 方式一：Homebrew Cask 安装
+### 方式一：官网直链下载安装包（已通过 Apple 官方安全认证，下载双击即用（Developer ID 公证 & Ed25519 签名校验））
+
+- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `7.0 MB`**：[`Glide_v1.1.45_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_arm64.dmg)
+  - SHA-256: `13ddf654a500f19891702b6985e20b707a9055587282c845319a9bafeb20dd3b`
+- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `12.1 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.45_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_universal.dmg)
+  - SHA-256: `43e72261b6d71e15e27a7574cec0fd27e5608eaeafd3e3a59672900f96eba2a1`
+
+### 方式二：Homebrew Cask 安装（适合终端用户）
 
 ```bash
 brew tap briskygates/tap
 brew install --cask glide
 
-# 或一行直接安装：
+# 或一行命令直接安装：
 brew install --cask briskygates/tap/glide
 ```
 
-### 方式二：官网直链下载 DMG（Apple Developer ID 官方签名与公证（零拦截直装）· Ed25519 签名清单校验）
-
-- **Apple Silicon (M1 / M2 / M3 / M4) 原生版 — `6.9 MB`**：[`Glide_v1.1.44_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_arm64.dmg)
-  - SHA-256: `48a373ae3bba149f86dfa51fc120d86afefba2398218b5e29d6a816fabbb7ee7`
-- **Universal 通用版 (Intel & Apple Silicon) — `11.8 MB`**：[`Glide_v1.1.44_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_universal.dmg)
-  - SHA-256: `c8480fd4c126077e0230bd6c144bb3729a5af1e9eb41deb194ebc1da57a88e2c`
-
-### 方式三：终端一行命令安装 / 安全原地升级
+### 方式三：终端一行命令安装 / 原地保留配置升级
 
 ```bash
 curl -fsSL https://glide-ai.fun/install.sh | bash
 ```
 
-## 免费在线鼠标诊断实验室（5 款浏览器直开工具，零安装零上传）
+## 免费在线鼠标体检实验室（5 款网页直开工具，免安装零上传）
 
-100% 在本地浏览器内运行，轻松区分硬件微动故障与 macOS 系统默认限制，支持导出高清验机报告图：
+不确定鼠标连点、侧键没反应或滚轮回跳是鼠标坏了还是 Mac 设置问题？浏览器打开 3 秒即可自测并保存报告图：
 
-- **[鼠标按键与 Mac 侧键在线测试台](https://www.glide-ai.fun/tools/mouse-test/)** — 一键实测左/右/中键、滚轮及罗技/雷蛇侧键 Button 4/5 响应。
-- **[鼠标双击连点（<50ms 脉冲图）& 拖拽断触检测](https://www.glide-ai.fun/tools/double-click-test/)** — 毫秒级排查微动连点与 360° 按住拖拽中断故障。
-- **[鼠标滚轮回跳检测 & 原生 vs 120Hz 丝滑对比台](https://www.glide-ai.fun/tools/scroll-wheel-test/)** — 抓取滚轮逆向回跳并同屏体验 Glide 120Hz 丝滑滚动。
-- **[鼠标回报率（Hz）实时示波与轨迹稳定度测试](https://www.glide-ai.fun/tools/polling-rate-test/)** — 直观对比蓝牙 125Hz 与 2.4GHz 接收器 1000Hz 真实回报率。
-- **[Win 转 Mac 快捷键与外接鼠标痛点速查台](https://www.glide-ai.fun/tools/win-to-mac-shortcuts/)** — 实时按键对照 `Win+方向键`、`Alt+Tab`、`Ctrl+X` 等 Mac 对应键与 Glide 一划手势。
+- **[鼠标按键与大拇指前后侧键在线测试台](https://www.glide-ai.fun/tools/mouse-test/)** — 点一下立即确认左键、右键、滚轮按压（中键）与前后侧键（侧键 4/5）是否正常响应。
+- **[鼠标自己双击连点（<50ms）与按住拖拽断触检测](https://www.glide-ai.fun/tools/double-click-test/)** — 3 秒分辨微动金属片老化连点与拖拽中途松脱。
+- **[滚轮往回乱跳检测 & 丝滑滚动对比台](https://www.glide-ai.fun/tools/scroll-wheel-test/)** — 检测滚轮编码器积灰回跳，并同屏直观对比普通顿挫滚轮与丝滑滚动。
+- **[鼠标移动平滑度与回报率（Hz）实时波形测试](https://www.glide-ai.fun/tools/polling-rate-test/)** — 直观对比蓝牙 125Hz 与无线接收器 500Hz / 1000Hz 的顺滑差距。
+- **[Windows 转 Mac 快捷键与鼠标操作速查台](https://www.glide-ai.fun/tools/win-to-mac-shortcuts/)** — 按下熟悉的 Windows 组合键，立刻看到对应的 Mac 按法与 Glide 一划手势。
 
-## Mac 高频键鼠痛点实战指南与架构对比
+## Mac 外接鼠标与窗口效率实用指南
 
-- **[如何在 Mac 上只反转外接鼠标滚轮方向，而不影响触控板自然滚动？](https://www.glide-ai.fun/guides/mac-reverse-mouse-scroll/)**
-- **[Mac 外接罗技 / 雷蛇 / 办公鼠标侧键前进后退失灵：免驱完美开启教程](https://www.glide-ai.fun/guides/mac-mouse-side-buttons/)**
-- **[Mac 窗口分屏吸附与 Option+Tab 智能切窗全指南（替代 Rectangle / Magnet / AltTab）](https://www.glide-ai.fun/guides/mac-window-snapping-and-alt-tab/)**
-- **[Glide 妙划对比 MOS + Rectangle + AltTab + SensibleSideButtons 四件套实测](https://www.glide-ai.fun/vs/mos-rectangle-alttab/)**
-- **[WGestures / StrokeIt 老用户转 Mac 鼠标手势平替与 BetterTouchTool 对比](https://www.glide-ai.fun/vs/wgestures-bettertouchtool/)**
-- **[Glide 妙划对比 Mac Mouse Fix 深度横评：只改滚轮侧键还是四合一全能效率工具？](https://www.glide-ai.fun/vs/mac-mouse-fix/)**
-- **[完整历史版本更新日志（共 45 个公开版本 · 最新 v1.1.44）](https://www.glide-ai.fun/changelog/)**
-- **[100% 本地离线隐私架构说明与 14 天无理由退款政策](https://www.glide-ai.fun/privacy/)**
+- **[Mac 外接鼠标滚轮怎么单独改方向且不误伤触控板？](https://www.glide-ai.fun/guides/mac-reverse-mouse-scroll/)**
+- **[Mac 21 种窗口拖边/手势分屏与免录屏 Option+Tab 切窗完整教程](https://www.glide-ai.fun/guides/mac-window-snapping-and-alt-tab/)**
+- **[罗技 / 雷蛇 / 办公鼠标在 Mac 上不装臃肿驱动直接用前后侧键教程](https://www.glide-ai.fun/guides/mac-mouse-side-buttons/)**
+- **[一个轻量软件替代 MOS + Rectangle + AltTab + 侧键四件套实测对比](https://www.glide-ai.fun/vs/mos-rectangle-alttab/)**
+- **[Mac Mouse Fix 替代对比：Glide 妙划 vs Mac Mouse Fix 3、MOS 与 LinearMouse](https://www.glide-ai.fun/vs/mac-mouse-fix/)**
+- **[Mac 鼠标手势软件对比：Glide 妙划 vs WGestures、MacGesture 与 BetterTouchTool](https://www.glide-ai.fun/vs/wgestures-bettertouchtool/)**
+- **[全部历史版本更新日志（累计 46 个版本 · 最新 v1.1.45）](https://www.glide-ai.fun/changelog/)**
+- **[本机离线隐私说明、服务条款与 14 天无理由退款保障](https://www.glide-ai.fun/privacy/)**
 
-## 授权与免费额度说明
+## 免费功能与一次买断说明
 
-- 免注册安装即享 **14 天全功能 Pro 体验**。
-- **核心功能永久免费**：基础 8 向手势、外接鼠标滚轮独立反向、120Hz 平滑滚动与常用窗口分屏到期后依然永久免费可用。
-- **拒绝订阅制**：买断制一次付费永久有效，支持爱发电（微信 / 支付宝）自助秒发激活码。
+- **免注册即享 14 天完整 Pro 试用**：下载打开直接体验全部功能，无需绑定邮箱或银行卡。
+- **基础核心永久免费**：到期后 8 向与画圈右键手势、停顿 0.2 秒罗盘提示、外接鼠标滚轮独立反向、全部 21 种窗口分屏、免录屏 `Option+Tab` 切窗器、脚本动作与一键导入旧版手势备份（含 `.glideconfig` / WGestures / xGestures）**永久免费不锁死**。
+- **一次买断终身解锁 Pro（拒绝按月订阅）**：解锁滚轮丝滑滚动、滚轮按压与拇指前后侧键自定义动作/划线、屏幕四角滚轮调音亮、按软件专属规则与自配密钥 AI 动作，支持设置内自助换机解绑，享 14 天无理由全额退款。

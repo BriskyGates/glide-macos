@@ -1,0 +1,35 @@
+# Glide for Mac — 公式リリース＆イシュートラッカー（日本語）
+
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**日本語公式サイト**](https://www.glide-ai.fun/ja/) · [**ブラウザお試しデモ**](https://www.glide-ai.fun/ja/#playground) · [**無料マウスオンライン診断**](https://www.glide-ai.fun/ja/tools/mouse-test/)
+
+> **4〜5本のMac常駐アプリを1つの軽量ネイティブアプリ（常駐メモリ `25–50 MB`・待機CPU `< 0.1%`）に統合：** 右ドラッグ＆トラックパッドジェスチャー（**3秒お試しの練習パッド**内蔵） ＋ 外付けマウスのみのホイール個別反転＆滑らかスクロール（60Hz / 120Hz モニター両対応） ＋ 21種類の画面分割＆画面収録権限不要の `⌥+Tab` ウィンドウ切替 ＋ 300MB超のメーカー製ドライバ不要で使えるホイール押下＆親指の前後サイドボタン。
+
+## ダウンロードと導入方法（v1.1.45 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
+
+- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `7.0 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.45_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_arm64.dmg)（SHA-256: `13ddf654a500f19891702b6985e20b707a9055587282c845319a9bafeb20dd3b`）
+- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `12.1 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.45_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_universal.dmg)（SHA-256: `43e72261b6d71e15e27a7574cec0fd27e5608eaeafd3e3a59672900f96eba2a1`）
+- **Homebrew Cask 導入**：`brew install --cask briskygates/tap/glide`
+- **ターミナル1行導入・設定を保ったまま安全更新**：`curl -fsSL https://glide-ai.fun/install.sh | bash`
+
+## 無料オンラインマウス診断ラボ（ブラウザ完結 5 ツール・インストール不要）
+
+- **[マウスボタン＆親指の前後サイドボタン診断ツール](https://www.glide-ai.fun/ja/tools/mouse-test/)** — 左右クリック、ホイール押し込み（中ボタン）、手前・奥サイドボタン（ボタン 4/5）の反応を3秒で確認。
+- **[勝手な二重クリック（チャタリング・50ms未満）＆ドラッグ途切れ診断](https://www.glide-ai.fun/ja/tools/double-click-test/)** — スイッチ摩耗による意図しない二重反応やドラッグ切れを波形グラフで切り分け。
+- **[スクロールホイール逆回転検知＆滑らかスクロール比較ラボ](https://www.glide-ai.fun/ja/tools/scroll-wheel-test/)** — ホイールの逆戻り現象をチェックし、標準のカクつきと滑らかスクロールを同画面で比較。
+- **[マウスポーリングレート (Hz) リアルタイム測定器](https://www.glide-ai.fun/ja/tools/polling-rate-test/)** — Bluetooth 125Hz と 2.4GHz 無線レシーバー 1000Hz の追従性を計測。
+- **[Windows→Mac ショートカット＆マウス操作変換ラボ](https://www.glide-ai.fun/ja/tools/win-to-mac-shortcuts/)** — `Win+矢印` や `Alt+Tab` に対応する Mac 操作＆Glide 一筆ジェスチャーを即検索。
+
+## Mac 外付けマウス・画面整理ガイド＆徹底比較
+
+- **[Macで外付けマウスのスクロール方向だけ反転し、トラックパッドは自然のまま維持する方法](https://www.glide-ai.fun/ja/guides/mac-reverse-mouse-scroll/)**
+- **[Macで21種類の画面分割と Option+Tab 個別ウィンドウ切替を1つにまとめる方法](https://www.glide-ai.fun/ja/guides/mac-window-snapping-and-alt-tab/)**
+- **[Logicool・Razerマウスの前後サイドボタン（戻る／進む）を重いLogi Options+なしで使う方法](https://www.glide-ai.fun/ja/guides/mac-mouse-side-buttons/)**
+- **[Glide vs MOS + Rectangle + AltTab + Mac Mouse Fix（250MB超の多重常駐を解消）](https://www.glide-ai.fun/ja/vs/mos-rectangle-alttab/)**
+- **[Mac Mouse Fix 代替比較：Glide vs Mac Mouse Fix 3・MOS・LinearMouse](https://www.glide-ai.fun/ja/vs/mac-mouse-fix/)**
+- **[Mac マウス＆トラックパッドジェスチャー比較：Glide vs BetterTouchTool・MacGesture・WGestures](https://www.glide-ai.fun/ja/vs/wgestures-bettertouchtool/)**
+- **[更新履歴・リリースノート一覧（全 46 バージョン · 最新 v1.1.45）](https://www.glide-ai.fun/ja/changelog/)**
+- **[端末内完結のプライバシー設計・利用規約・14日間全額返金保証](https://www.glide-ai.fun/ja/privacy/)**
+
+## 無料プランと買い切りライセンス
+
+登録不要で **14日間すべての Pro 機能を無料試用** できます。試用終了後も基本8方向・円形ジェスチャー、外付けマウスホイールの個別反転、全21種の画面分割、画面収録権限不要の `Option+Tab` 切替、旧設定バックアップの一括取り込み（`.glideconfig` / WGestures / xGestures）は**永久無料**。滑らかスクロールやホイール押下・前後サイドボタン割当、四隅ホイール調整、アプリ別設定は**サブスクなしの買い切り Pro**（14日間返金保証付き）で永続解放されます。

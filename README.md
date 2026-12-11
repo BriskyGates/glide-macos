@@ -1,26 +1,33 @@
 # Glide for Mac (妙划) — Official Releases & Issue Tracker
 
-[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**Official Website**](https://www.glide-ai.fun/en/) · [**Interactive Gesture Playground**](https://www.glide-ai.fun/en/#playground) · [**Free Online Mouse Lab**](https://www.glide-ai.fun/en/tools/mouse-test/)
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**English Site**](https://www.glide-ai.fun/en/) · [**简体中文官网**](https://www.glide-ai.fun/) · [**繁體中文官網**](https://www.glide-ai.fun/zh-tw/) · [**日本語公式**](https://www.glide-ai.fun/ja/)
 
-> **One native Swift 6 app (`25–50 MB` RAM, `< 0.1%` idle CPU) that replaces 4 separate macOS background utilities:** Mouse & Trackpad Stroke Gestures + 120Hz Smooth Wheel & Per-Device Scroll Inversion + 21-Layout Window Snapping & Smart `⌥+Tab` Switcher + Driverless Mouse Side Buttons.
+> **One lightweight native Mac app (`25–50 MB` RAM, `< 0.1%` idle CPU) that replaces 4 separate menu-bar utilities:** Right-Click & Trackpad Gestures + Separate Mouse Wheel Inversion & Silky Smooth Scroll + 21-Layout Window Snapping & Zero-Screen-Recording `⌥+Tab` Switcher + Wheel-Click & Thumb Side Buttons.
 
-## Why Glide Instead of Running 4 Separate Daemons?
+## Why Glide Instead of Running 4 Separate Background Apps?
 
-Most external-mouse and Windows-to-Mac power users end up running **MOS + Rectangle + AltTab + SensibleSideButtons (or 300 MB+ Logi Options+)** simultaneously. Multiple apps registering competing macOS `CGEventTap` hooks consume **250 MB+ RAM** and frequently cause scroll stutter, dropped gestures, or post-sleep freezes.
+Most external-mouse and Windows-to-Mac users end up installing **4–5 separate utilities** at once (a scroll reverser, a window snapper, a window switcher, plus a side-button helper or 300 MB+ OEM driver). Running multiple background input utilities simultaneously consumes **250 MB+ RAM** and can cause scroll stutter, missed clicks, or post-sleep freezes.
 
-Glide unifies all four pipelines inside **one native Swift 6 event loop**:
+Glide brings all four everyday workflows together in **one clean native Mac app**:
 
-| Capability | Traditional Multi-App Mac Stack | Glide v1.1.44 (4-in-1 Native Swift) |
+| Capability | Typical 4-App Mac Setup | Glide v1.1.45 (4-in-1 Native App) |
 | :--- | :--- | :--- |
-| **External Mouse Scroll Inversion** | MOS / Scroll Reverser / Mac Mouse Fix | Hardware-isolated wheel inversion (keeps MacBook Trackpad & Magic Mouse natural) + **120Hz subpixel damping** |
-| **Mouse & Trackpad Stroke Gestures** | MacGesture / WGestures / BetterTouchTool | 8-way & multi-stroke gestures (`42+` actions, live HUD, 3-second safe sandbox) |
-| **Window Snapping & Per-Window Switcher** | Rectangle / Magnet + AltTab | Drag-to-edge + gesture snapping (`21` layouts) + Master-Detail Smart Window Switcher |
-| **Mouse Side Buttons (Button 3/4/5)** | SensibleSideButtons / Logi Options+ | Driverless Back/Forward mapping + hold-side-button stroke gestures + 4-corner wheel volume/brightness |
-| **Memory & Idle CPU Footprint** | ~250 MB+ across 4–5 processes | **`25–50 MB` total RAM · `< 0.1%` idle CPU** |
+| **External Mouse Wheel Inversion** | MOS / Scroll Reverser / Mac Mouse Fix | Separate external wheel inversion (free forever; keeps MacBook Trackpad & Magic Mouse natural) + **silky smooth scrolling on 60Hz & 120Hz displays (Pro)** |
+| **Mouse & Trackpad Gestures** | MacGesture / WGestures / BetterTouchTool | 8-way, diagonal & circle gestures (`42+` actions, live stroke preview, **3-Second Safe Practice Pad**, free core) |
+| **Window Snapping & Window Switcher** | Rectangle / Magnet + AltTab | Drag-to-edge, gesture snapping & classic `Control+Option` hotkeys (`21` layouts, free) + Zero-Screen-Recording `⌥+Tab` Window Switcher (free) |
+| **Wheel-Click & Thumb Side Buttons** | SensibleSideButtons / 300MB+ Logi Options+ | Ready-to-use Wheel-Click (Middle) & Rear/Front Thumb Side Buttons (Button 3/4/5) + hold-to-draw + 4-corner wheel volume/brightness (Pro) |
+| **Memory & Standby CPU** | ~250 MB+ across 4–5 background apps | **`25–50 MB` total RAM · `< 0.1%` idle CPU** |
 
-## Quick Install (v1.1.44 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
+## Quick Install (v1.1.45 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
 
-### Option 1: Homebrew Cask
+### Option 1: Direct DMG Download (Apple Security Verified · Ready to Open (Developer ID Notarized & Ed25519 Signed))
+
+- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `7.0 MB`**: [`Glide_v1.1.45_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_arm64.dmg)
+  - SHA-256: `13ddf654a500f19891702b6985e20b707a9055587282c845319a9bafeb20dd3b`
+- **All-Macs Build (Intel & M1–M4 Universal) — `12.1 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.45_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_universal.dmg)
+  - SHA-256: `43e72261b6d71e15e27a7574cec0fd27e5608eaeafd3e3a59672900f96eba2a1`
+
+### Option 2: Homebrew Cask
 
 ```bash
 brew tap briskygates/tap
@@ -30,13 +37,6 @@ brew install --cask glide
 brew install --cask briskygates/tap/glide
 ```
 
-### Option 2: Direct DMG Download (Apple Developer ID Signed & Notarized (Gatekeeper zero-warning install) + Ed25519 Signed Manifest)
-
-- **Apple Silicon (M1 / M2 / M3 / M4) — `6.9 MB`**: [`Glide_v1.1.44_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_arm64.dmg)
-  - SHA-256: `48a373ae3bba149f86dfa51fc120d86afefba2398218b5e29d6a816fabbb7ee7`
-- **Universal Binary (Intel & Apple Silicon) — `11.8 MB`**: [`Glide_v1.1.44_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.44_universal.dmg)
-  - SHA-256: `c8480fd4c126077e0230bd6c144bb3729a5af1e9eb41deb194ebc1da57a88e2c`
-
 ### Option 3: One-Line Terminal Install / In-Place Upgrade
 
 ```bash
@@ -45,31 +45,31 @@ curl -fsSL https://glide-ai.fun/install.sh | bash
 
 ## Free Online Mouse Diagnostic Lab (5 Browser Utilities, Zero Install)
 
-Run hardware & macOS input checks locally in your browser with zero uploads and export an HD PNG report:
+Test your mouse hardware directly in your browser with zero uploads and export an HD PNG report:
 
-- **[Online Mouse Button & Side-Button Tester](https://www.glide-ai.fun/en/tools/mouse-test/)** — Verify Left, Right, Middle click, scroll wheel, and Mouse Button 4/5 side keys.
-- **[Mouse Double-Click (<50ms) & Hold-and-Drag Test](https://www.glide-ai.fun/en/tools/double-click-test/)** — Catch micro-switch chattering and drag drop-outs on a live millisecond chart.
-- **[Scroll Wheel Jump Detector & 120Hz Smoothness Comparator](https://www.glide-ai.fun/en/tools/scroll-wheel-test/)** — Detect encoder reverse-jumps and compare macOS stepped scrolling vs Glide 120Hz smoothing.
-- **[Mouse Polling Rate (Hz) Live Waveform Analyzer](https://www.glide-ai.fun/en/tools/polling-rate-test/)** — Benchmark 125Hz Bluetooth vs 500Hz/1000Hz wireless dongles on macOS & PC.
-- **[Interactive Windows-to-Mac Shortcut & Mouse Finder](https://www.glide-ai.fun/en/tools/win-to-mac-shortcuts/)** — Press any Windows shortcut live to see the macOS key & Glide 1-stroke gesture equivalent.
+- **[Online Mouse Button & Thumb Side-Button Tester](https://www.glide-ai.fun/en/tools/mouse-test/)** — Check Left, Right, Wheel-Click (Middle), scroll wheel, and Rear/Front thumb side buttons (Button 4/5).
+- **[Unwanted Double-Click (<50ms) & Hold-and-Drag Test](https://www.glide-ai.fun/en/tools/double-click-test/)** — Spot aging micro-switch bounce and drag drop-outs in 3 seconds.
+- **[Scroll Wheel Jump Detector & Smoothness Comparator](https://www.glide-ai.fun/en/tools/scroll-wheel-test/)** — Catch reverse-jump wheel glitches and compare stepped scrolling vs silky smooth scrolling.
+- **[Mouse Polling Rate (Hz) Live Waveform Analyzer](https://www.glide-ai.fun/en/tools/polling-rate-test/)** — Compare 125Hz Bluetooth vs 500Hz/1000Hz wireless receivers live.
+- **[Interactive Windows-to-Mac Shortcut & Mouse Finder](https://www.glide-ai.fun/en/tools/win-to-mac-shortcuts/)** — Press any Windows shortcut to see its Mac equivalent and 1-stroke Glide gesture.
 
-## Deep-Dive macOS Input & Window Guides
+## Deep-Dive macOS Mouse & Window Guides
 
-- **[How to Reverse External Mouse Scroll on Mac Without Reversing Trackpad](https://www.glide-ai.fun/en/guides/mac-reverse-mouse-scroll/)** — Hardware-level `CGEventTap` separation + 120Hz smooth wheel setup.
-- **[Fix Logitech / Razer / USB Mouse Side Buttons on Mac Without OEM Bloatware](https://www.glide-ai.fun/en/guides/mac-mouse-side-buttons/)** — Instant Button 3/4/5 Back & Forward in Safari, Chrome, Arc, Finder, and VS Code.
-- **[Mac Window Snapping & Option+Tab Per-Window Switcher Guide](https://www.glide-ai.fun/en/guides/mac-window-snapping-and-alt-tab/)** — Replace Rectangle, Magnet, and AltTab with 21 snap layouts & split-pane preview.
-- **[Glide vs MOS + Rectangle + AltTab + SensibleSideButtons Benchmark](https://www.glide-ai.fun/en/vs/mos-rectangle-alttab/)** — Memory, latency, and `CGEventTap` conflict breakdown.
-- **[Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glide-ai.fun/en/vs/wgestures-bettertouchtool/)** — Keep your Windows right-click gesture muscle memory on macOS.
-- **[Glide vs Mac Mouse Fix (2026 Comparison)](https://www.glide-ai.fun/en/vs/mac-mouse-fix/)** — Smooth scroll + side buttons vs full 4-in-1 gestures, window snapping & Option+Tab switcher.
-- **[Full Changelog & Release Notes (45 Releases, Latest v1.1.44)](https://www.glide-ai.fun/en/changelog/)**
-- **[100% Local-First Privacy Architecture & 14-Day Refund Policy](https://www.glide-ai.fun/en/privacy/)**
+- **[How to Reverse External Mouse Scroll on Mac Without Reversing Trackpad](https://www.glide-ai.fun/en/guides/mac-reverse-mouse-scroll/)** — Separate mouse & trackpad scroll directions + smooth scrolling on 60Hz/120Hz monitors.
+- **[Mac Window Snapping (21 Layouts) & Option+Tab Per-Window Switcher Guide](https://www.glide-ai.fun/en/guides/mac-window-snapping-and-alt-tab/)** — Edge snapping, classic `Control+Option` hotkeys, and zero-Screen-Recording window switching.
+- **[Fix Logitech / Razer / USB Mouse Side Buttons on Mac Without Logi Options+](https://www.glide-ai.fun/en/guides/mac-mouse-side-buttons/)** — Instant Rear/Front thumb button Back & Forward across Finder, Safari, Chrome, Arc, and VS Code.
+- **[Glide vs MOS + Rectangle + AltTab + Mac Mouse Fix Benchmark](https://www.glide-ai.fun/en/vs/mos-rectangle-alttab/)** — Memory, responsiveness, and multi-app conflict comparison.
+- **[Mac Mouse Fix Alternative: Glide vs Mac Mouse Fix 3, MOS & LinearMouse](https://www.glide-ai.fun/en/vs/mac-mouse-fix/)** — Smooth scroll + side buttons vs full 4-in-1 gestures, window snapping & `⌥+Tab` switcher.
+- **[Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glide-ai.fun/en/vs/wgestures-bettertouchtool/)** — Protects normal right-clicks, imports legacy gesture backups, and supports trackpad strokes.
+- **[Full Changelog & Release Notes (46 Releases, Latest v1.1.45)](https://www.glide-ai.fun/en/changelog/)**
+- **[100% On-Device Privacy & 14-Day Refund Guarantee](https://www.glide-ai.fun/en/privacy/)**
 
 ## Pricing & Free Tier
 
-- **14-Day Full Pro Trial** out of the box (no account or credit card required).
-- **Core Forever-Free Tier**: Essential 8-way gestures, external mouse wheel independent inversion, 120Hz smooth scrolling, and core window snapping remain usable free forever.
-- **Zero Subscriptions**: Optional one-time lifetime license for multi-Mac workflows, custom multi-stroke/app-specific rules, and Smart Window Switcher Pro.
+- **14-Day Full Pro Trial** out of the box (no sign-up or credit card required).
+- **Core Forever-Free Tier**: 8-way & circle right-click gestures, 0.2s hold compass, separate external mouse wheel inversion, all 21 window snap layouts, `Option+Tab` per-window switcher, Shell/AppleScript actions, and one-click legacy gesture backup import (`.glideconfig` / WGestures / xGestures) stay free forever.
+- **One-Time Lifetime Pro Buyout (Zero Subscriptions)**: Unlocks silky smooth scrolling, Wheel-Click & Thumb Back/Forward Side Buttons (Button 3/4/5) + hold-to-draw, 4-corner wheel volume/brightness, per-app profiles, external pointer speed, and optional own-key AI—backed by a 14-day money-back guarantee.
 
 ## Feedback & Bug Reports
 
-Found an app conflict, edge-case mouse button issue, or have a gesture action request? Open an [Issue](./issues) with your macOS version and mouse/trackpad model!
+Found an app conflict, mouse button quirk, or have a feature idea? Open an [Issue](./issues) with your macOS version and mouse/trackpad model!
