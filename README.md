@@ -10,7 +10,7 @@ Most external-mouse and Windows-to-Mac users end up installing **4–5 separate 
 
 Glide brings all four everyday workflows together in **one clean native Mac app**:
 
-| Capability | Typical 4-App Mac Setup | Glide v1.1.45 (4-in-1 Native App) |
+| Capability | Typical 4-App Mac Setup | Glide v1.1.48 (4-in-1 Native App) |
 | :--- | :--- | :--- |
 | **External Mouse Wheel Inversion** | MOS / Scroll Reverser / Mac Mouse Fix | Separate external wheel inversion (free forever; keeps MacBook Trackpad & Magic Mouse natural) + **silky smooth scrolling on 60Hz & 120Hz displays (Pro)** |
 | **Mouse & Trackpad Gestures** | MacGesture / WGestures / BetterTouchTool | 8-way, diagonal & circle gestures (`42+` actions, live stroke preview, **3-Second Safe Practice Pad**, free core) |
@@ -18,14 +18,14 @@ Glide brings all four everyday workflows together in **one clean native Mac app*
 | **Wheel-Click & Thumb Side Buttons** | SensibleSideButtons / 300MB+ Logi Options+ | Ready-to-use Wheel-Click (Middle) & Rear/Front Thumb Side Buttons (Button 3/4/5) + hold-to-draw + 4-corner wheel volume/brightness (Pro) |
 | **Memory & Standby CPU** | ~250 MB+ across 4–5 background apps | **`25–50 MB` total RAM · `< 0.1%` idle CPU** |
 
-## Quick Install (v1.1.45 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
+## Quick Install (v1.1.48 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
 
 ### Option 1: Direct DMG Download (Apple Security Verified · Ready to Open (Developer ID Notarized & Ed25519 Signed))
 
-- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `7.0 MB`**: [`Glide_v1.1.45_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_arm64.dmg)
-  - SHA-256: `13ddf654a500f19891702b6985e20b707a9055587282c845319a9bafeb20dd3b`
-- **All-Macs Build (Intel & M1–M4 Universal) — `12.1 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.45_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_universal.dmg)
-  - SHA-256: `43e72261b6d71e15e27a7574cec0fd27e5608eaeafd3e3a59672900f96eba2a1`
+- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `7.1 MB`**: [`Glide_v1.1.48_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_arm64.dmg)
+  - SHA-256: `30ac9e489efd10beedd9f2d57f51cade3966e1c373f8cd4d313c049f99b6210e`
+- **All-Macs Build (Intel & M1–M4 Universal) — `12.3 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.48_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_universal.dmg)
+  - SHA-256: `2137e115e968d4e8d93d005d60456382a9824802880a424167cc57f652f13152`
 
 ### Option 2: Homebrew Cask
 
@@ -56,12 +56,15 @@ Test your mouse hardware directly in your browser with zero uploads and export a
 ## Deep-Dive macOS Mouse & Window Guides
 
 - **[How to Reverse External Mouse Scroll on Mac Without Reversing Trackpad](https://www.glide-ai.fun/en/guides/mac-reverse-mouse-scroll/)** — Separate mouse & trackpad scroll directions + smooth scrolling on 60Hz/120Hz monitors.
+- **[Logi Options+ Stuck Loading on Mac? Lightweight Native Alternative for MX Master](https://www.glide-ai.fun/en/guides/logi-options-plus-alternative/)** — Replace 300MB+ background agents that hang after sleep with one 25–50 MB native process.
+- **[Mac mini M4 PC Mouse & Mechanical Keyboard Setup Guide (Skip Magic Mouse)](https://www.glide-ai.fun/en/guides/mac-mini-m4-mouse-keyboard-setup/)** — 3-minute setup for wheel direction, thumb side buttons, Win/Alt modifiers, and 21 snap layouts.
+- **[Run Razer, Logitech GPW & PAW3395 Gaming Mice at 1000Hz on Mac Without Synapse or G HUB](https://www.glide-ai.fun/en/guides/gaming-mouse-on-mac-no-synapse/)** — Keep onboard DPI & 1000Hz wireless polling with driverless side buttons and Game Mode bypass.
 - **[Mac Window Snapping (21 Layouts) & Option+Tab Per-Window Switcher Guide](https://www.glide-ai.fun/en/guides/mac-window-snapping-and-alt-tab/)** — Edge snapping, classic `Control+Option` hotkeys, and zero-Screen-Recording window switching.
 - **[Fix Logitech / Razer / USB Mouse Side Buttons on Mac Without Logi Options+](https://www.glide-ai.fun/en/guides/mac-mouse-side-buttons/)** — Instant Rear/Front thumb button Back & Forward across Finder, Safari, Chrome, Arc, and VS Code.
 - **[Glide vs MOS + Rectangle + AltTab + Mac Mouse Fix Benchmark](https://www.glide-ai.fun/en/vs/mos-rectangle-alttab/)** — Memory, responsiveness, and multi-app conflict comparison.
 - **[Mac Mouse Fix Alternative: Glide vs Mac Mouse Fix 3, MOS & LinearMouse](https://www.glide-ai.fun/en/vs/mac-mouse-fix/)** — Smooth scroll + side buttons vs full 4-in-1 gestures, window snapping & `⌥+Tab` switcher.
 - **[Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glide-ai.fun/en/vs/wgestures-bettertouchtool/)** — Protects normal right-clicks, imports legacy gesture backups, and supports trackpad strokes.
-- **[Full Changelog & Release Notes (46 Releases, Latest v1.1.45)](https://www.glide-ai.fun/en/changelog/)**
+- **[Full Changelog & Release Notes (49 Releases, Latest v1.1.48)](https://www.glide-ai.fun/en/changelog/)**
 - **[100% On-Device Privacy & 14-Day Refund Guarantee](https://www.glide-ai.fun/en/privacy/)**
 
 ## Pricing & Free Tier

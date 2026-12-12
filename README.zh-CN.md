@@ -10,7 +10,7 @@
 
 Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 
-| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.45（四合一轻量原生） |
+| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.48（四合一轻量原生） |
 | :--- | :--- | :--- |
 | **外接鼠标滚轮单独反向与丝滑** | MOS / Scroll Reverser / Mac Mouse Fix | 只改外接鼠标滚轮方向，绝不误伤触控板自然滚动（永久免费）+ **滚轮丝滑滚动（60Hz 普通外接屏与 120Hz 屏幕皆顺滑，Pro）** |
 | **鼠标右键与触控板划线手势** | MacGesture / WGestures / BTT | 8 向、斜向与画圈手势（内置 `42+` 常用动作、实时轨迹提示、**3 秒免打扰试划画板**，核心永久免费） |
@@ -18,14 +18,14 @@ Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 | **鼠标中键、前后侧键与四角调音亮** | SensibleSideButtons / 300MB+ 厂商驱动 | 直用滚轮按压（中键）与大拇指前后侧键（对应侧键 3/4/5，一键前进/后退或按住划线）+ 屏幕四角拨滚轮调音量亮度（Pro） |
 | **后台内存与静置功耗** | 4–5 个后台应用共 ~250 MB+ | **常驻 `25–50 MB` · 待机静置 CPU `< 0.1%`** |
 
-## 下载安装与原地升级（v1.1.45 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下载安装与原地升级（v1.1.48 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
 ### 方式一：官网直链下载安装包（已通过 Apple 官方安全认证，下载双击即用（Developer ID 公证 & Ed25519 签名校验））
 
-- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `7.0 MB`**：[`Glide_v1.1.45_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_arm64.dmg)
-  - SHA-256: `13ddf654a500f19891702b6985e20b707a9055587282c845319a9bafeb20dd3b`
-- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `12.1 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.45_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_universal.dmg)
-  - SHA-256: `43e72261b6d71e15e27a7574cec0fd27e5608eaeafd3e3a59672900f96eba2a1`
+- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `7.1 MB`**：[`Glide_v1.1.48_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_arm64.dmg)
+  - SHA-256: `30ac9e489efd10beedd9f2d57f51cade3966e1c373f8cd4d313c049f99b6210e`
+- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `12.3 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.48_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_universal.dmg)
+  - SHA-256: `2137e115e968d4e8d93d005d60456382a9824802880a424167cc57f652f13152`
 
 ### 方式二：Homebrew Cask 安装（适合终端用户）
 
@@ -56,12 +56,15 @@ curl -fsSL https://glide-ai.fun/install.sh | bash
 ## Mac 外接鼠标与窗口效率实用指南
 
 - **[Mac 外接鼠标滚轮怎么单独改方向且不误伤触控板？](https://www.glide-ai.fun/guides/mac-reverse-mouse-scroll/)**
+- **[Mac 版 Logi Options+ 无限转圈且占 300MB+ 内存？罗技鼠标轻量原生替代方案](https://www.glide-ai.fun/guides/logi-options-plus-alternative/)**
+- **[Mac mini M4 外接普通 PC 鼠标与机械键盘 3 分钟开荒设置指南](https://www.glide-ai.fun/guides/mac-mini-m4-mouse-keyboard-setup/)**
+- **[雷蛇 / 罗技 GPW / 3395 游戏鼠标在 Mac 免装 Synapse 与 G HUB 满血 1000Hz 指南](https://www.glide-ai.fun/guides/gaming-mouse-on-mac-no-synapse/)**
 - **[Mac 21 种窗口拖边/手势分屏与免录屏 Option+Tab 切窗完整教程](https://www.glide-ai.fun/guides/mac-window-snapping-and-alt-tab/)**
 - **[罗技 / 雷蛇 / 办公鼠标在 Mac 上不装臃肿驱动直接用前后侧键教程](https://www.glide-ai.fun/guides/mac-mouse-side-buttons/)**
 - **[一个轻量软件替代 MOS + Rectangle + AltTab + 侧键四件套实测对比](https://www.glide-ai.fun/vs/mos-rectangle-alttab/)**
 - **[Mac Mouse Fix 替代对比：Glide 妙划 vs Mac Mouse Fix 3、MOS 与 LinearMouse](https://www.glide-ai.fun/vs/mac-mouse-fix/)**
 - **[Mac 鼠标手势软件对比：Glide 妙划 vs WGestures、MacGesture 与 BetterTouchTool](https://www.glide-ai.fun/vs/wgestures-bettertouchtool/)**
-- **[全部历史版本更新日志（累计 46 个版本 · 最新 v1.1.45）](https://www.glide-ai.fun/changelog/)**
+- **[全部历史版本更新日志（累计 49 个版本 · 最新 v1.1.48）](https://www.glide-ai.fun/changelog/)**
 - **[本机离线隐私说明、服务条款与 14 天无理由退款保障](https://www.glide-ai.fun/privacy/)**
 
 ## 免费功能与一次买断说明

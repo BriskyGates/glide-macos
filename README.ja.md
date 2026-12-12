@@ -4,10 +4,10 @@
 
 > **4〜5本のMac常駐アプリを1つの軽量ネイティブアプリ（常駐メモリ `25–50 MB`・待機CPU `< 0.1%`）に統合：** 右ドラッグ＆トラックパッドジェスチャー（**3秒お試しの練習パッド**内蔵） ＋ 外付けマウスのみのホイール個別反転＆滑らかスクロール（60Hz / 120Hz モニター両対応） ＋ 21種類の画面分割＆画面収録権限不要の `⌥+Tab` ウィンドウ切替 ＋ 300MB超のメーカー製ドライバ不要で使えるホイール押下＆親指の前後サイドボタン。
 
-## ダウンロードと導入方法（v1.1.45 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
+## ダウンロードと導入方法（v1.1.48 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
 
-- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `7.0 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.45_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_arm64.dmg)（SHA-256: `13ddf654a500f19891702b6985e20b707a9055587282c845319a9bafeb20dd3b`）
-- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `12.1 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.45_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.45_universal.dmg)（SHA-256: `43e72261b6d71e15e27a7574cec0fd27e5608eaeafd3e3a59672900f96eba2a1`）
+- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `7.1 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.48_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_arm64.dmg)（SHA-256: `30ac9e489efd10beedd9f2d57f51cade3966e1c373f8cd4d313c049f99b6210e`）
+- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `12.3 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.48_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_universal.dmg)（SHA-256: `2137e115e968d4e8d93d005d60456382a9824802880a424167cc57f652f13152`）
 - **Homebrew Cask 導入**：`brew install --cask briskygates/tap/glide`
 - **ターミナル1行導入・設定を保ったまま安全更新**：`curl -fsSL https://glide-ai.fun/install.sh | bash`
 
@@ -22,12 +22,15 @@
 ## Mac 外付けマウス・画面整理ガイド＆徹底比較
 
 - **[Macで外付けマウスのスクロール方向だけ反転し、トラックパッドは自然のまま維持する方法](https://www.glide-ai.fun/ja/guides/mac-reverse-mouse-scroll/)**
+- **[Mac版 Logi Options+ が無限ロードで起動しない・300MB超で重い時の軽量ネイティブ代替ガイド](https://www.glide-ai.fun/ja/guides/logi-options-plus-alternative/)**
+- **[M4 Mac mini にWindows用マウスとメカニカルキーボードを繋ぐ最適初期設定ガイド](https://www.glide-ai.fun/ja/guides/mac-mini-m4-mouse-keyboard-setup/)**
+- **[Razer・G PRO (GPW)・PAW3395 ゲーミングマウスをMacでSynapse／G HUBなし・1000Hzで使う方法](https://www.glide-ai.fun/ja/guides/gaming-mouse-on-mac-no-synapse/)**
 - **[Macで21種類の画面分割と Option+Tab 個別ウィンドウ切替を1つにまとめる方法](https://www.glide-ai.fun/ja/guides/mac-window-snapping-and-alt-tab/)**
 - **[Logicool・Razerマウスの前後サイドボタン（戻る／進む）を重いLogi Options+なしで使う方法](https://www.glide-ai.fun/ja/guides/mac-mouse-side-buttons/)**
 - **[Glide vs MOS + Rectangle + AltTab + Mac Mouse Fix（250MB超の多重常駐を解消）](https://www.glide-ai.fun/ja/vs/mos-rectangle-alttab/)**
 - **[Mac Mouse Fix 代替比較：Glide vs Mac Mouse Fix 3・MOS・LinearMouse](https://www.glide-ai.fun/ja/vs/mac-mouse-fix/)**
 - **[Mac マウス＆トラックパッドジェスチャー比較：Glide vs BetterTouchTool・MacGesture・WGestures](https://www.glide-ai.fun/ja/vs/wgestures-bettertouchtool/)**
-- **[更新履歴・リリースノート一覧（全 46 バージョン · 最新 v1.1.45）](https://www.glide-ai.fun/ja/changelog/)**
+- **[更新履歴・リリースノート一覧（全 49 バージョン · 最新 v1.1.48）](https://www.glide-ai.fun/ja/changelog/)**
 - **[端末内完結のプライバシー設計・利用規約・14日間全額返金保証](https://www.glide-ai.fun/ja/privacy/)**
 
 ## 無料プランと買い切りライセンス

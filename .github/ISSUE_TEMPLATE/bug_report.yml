@@ -7,7 +7,7 @@ body:
     id: version
     attributes:
       label: Glide Version & macOS Version / 软件与系统版本
-      placeholder: "e.g. Glide v1.1.45, macOS 15 Sequoia (M3 Pro)"
+      placeholder: "e.g. Glide v1.1.48, macOS 15 Sequoia (M3 Pro)"
     validations:
       required: true
   - type: input
