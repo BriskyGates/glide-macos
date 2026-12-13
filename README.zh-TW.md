@@ -1,37 +1,41 @@
 # Glide 妙劃 — 官方版本發佈與問題回報倉（繁體中文）
 
-[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**繁體中文官網**](https://www.glide-ai.fun/zh-tw/) · [**線上試劃手勢畫板**](https://www.glide-ai.fun/zh-tw/#playground) · [**免費滑鼠線上體檢**](https://www.glide-ai.fun/zh-tw/tools/mouse-test/)
+[**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**繁體中文官網**](https://www.glidemac.com/zh-tw/) · [**線上試劃手勢畫板**](https://www.glidemac.com/zh-tw/#playground) · [**免費滑鼠線上體檢**](https://www.glidemac.com/zh-tw/tools/mouse-test/)
 
 > **專為外接螢幕與外接滑鼠 Mac 使用者打造（純原生開發，常駐記憶體 `25–50 MB`、待機 CPU `< 0.1%`）：** 用一套清爽軟體整合 8 向滑鼠與觸控板劃線手勢、外接滑鼠滾輪獨立反向與絲滑捲動（60Hz 一般螢幕與 120Hz 螢幕皆順滑）、21 種視窗拖邊／手勢分割 & 免螢幕錄影權限 `⌥+Tab` 單視窗切換器，以及無須安裝 300MB+ 原廠驅動的滾輪按壓與拇指前後側鍵。
 
-## 下載安裝與原地升級（v1.1.48 · 支援 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下載安裝與原地升級（v1.1.50 · 支援 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
-- **M 系列晶片輕量版（2020 年底後 M1–M4 電腦 / Apple Silicon）— `7.1 MB`（已通過 Apple 官方安全認證，下載雙擊即用（Developer ID 公證 & Ed25519 簽章校驗））**：[`Glide_v1.1.48_arm64.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_arm64.dmg)（SHA-256: `30ac9e489efd10beedd9f2d57f51cade3966e1c373f8cd4d313c049f99b6210e`）
-- **全機種通用版（Intel 與 M1–M4 電腦皆可用 / Universal）— `12.3 MB`** *（不確定電腦型號直接選此項）*：[`Glide_v1.1.48_universal.dmg`](https://www.glide-ai.fun/downloads/Glide_v1.1.48_universal.dmg)（SHA-256: `2137e115e968d4e8d93d005d60456382a9824802880a424167cc57f652f13152`）
+- **M 系列晶片輕量版（2020 年底後 M1–M4 電腦 / Apple Silicon）— `6.1 MB`（已通過 Apple 官方安全認證，下載雙擊即用（Developer ID 公證 & Ed25519 簽章校驗））**：[`Glide_v1.1.50_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.50_arm64.dmg)（SHA-256: `95e4917b838eecb3265b0aa8c18577058a80c61c34b09482cd640c4e4d1dddfb`）
+- **全機種通用版（Intel 與 M1–M4 電腦皆可用 / Universal）— `12.4 MB`** *（不確定電腦型號直接選此項）*：[`Glide_v1.1.50_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.50_universal.dmg)（SHA-256: `49c4a06204c11b5bda455bf7ac92e03bdcff69531a3db75756119f6ef91d039b`）
 - **Homebrew Cask 一行安裝**：`brew install --cask briskygates/tap/glide`
-- **終端機一行安裝／保留設定原地更新**：`curl -fsSL https://glide-ai.fun/install.sh | bash`
+- **終端機一行安裝／保留設定原地更新**：`curl -fsSL https://glidemac.com/install.sh | bash`
 
 ## 免費線上滑鼠體檢實驗室（5 款瀏覽器直開工具，免安裝零上傳）
 
-- **[滑鼠按鍵與大拇指前後側鍵線上測試台](https://www.glide-ai.fun/zh-tw/tools/mouse-test/)** — 即時測試左／右鍵、滾輪按壓（中鍵）與拇指前後側鍵（側鍵 4/5）。
-- **[滑鼠自己雙擊連點（<50ms）與長按拖曳斷觸檢測](https://www.glide-ai.fun/zh-tw/tools/double-click-test/)** — 3 秒分辨微動老化連點與拖曳中途斷開，內建 3 秒免打擾試劃畫板同款直覺回饋。
-- **[滑鼠滾輪回跳檢測 & 絲滑捲動對比器](https://www.glide-ai.fun/zh-tw/tools/scroll-wheel-test/)** — 檢查滾輪積灰逆向亂跳，並同畫面體驗一般頓挫滾輪與絲滑捲動的差距。
-- **[滑鼠回報率（Hz）即時波形測試儀](https://www.glide-ai.fun/zh-tw/tools/polling-rate-test/)** — 實測藍牙 125Hz 與 2.4GHz 接收器 1000Hz 移動平順度。
-- **[Windows 轉 Mac 快捷鍵與滑鼠操作即時速查台](https://www.glide-ai.fun/zh-tw/tools/win-to-mac-shortcuts/)** — 按鍵即時對照 `Win+左右分割`、`Alt+Tab` 與 Glide 一筆手勢。
+- **[滑鼠按鍵與大拇指前後側鍵線上測試台](https://www.glidemac.com/zh-tw/tools/mouse-test/)** — 即時測試左／右鍵、滾輪按壓（中鍵）與拇指前後側鍵（側鍵 4/5）。
+- **[滑鼠自己雙擊連點（<50ms）與長按拖曳斷觸檢測](https://www.glidemac.com/zh-tw/tools/double-click-test/)** — 3 秒分辨微動老化連點與拖曳中途斷開，內建 3 秒免打擾試劃畫板同款直覺回饋。
+- **[滑鼠滾輪回跳檢測 & 絲滑捲動對比器](https://www.glidemac.com/zh-tw/tools/scroll-wheel-test/)** — 檢查滾輪積灰逆向亂跳，並同畫面體驗一般頓挫滾輪與絲滑捲動的差距。
+- **[滑鼠回報率（Hz）即時波形測試儀](https://www.glidemac.com/zh-tw/tools/polling-rate-test/)** — 實測藍牙 125Hz 與 2.4GHz 接收器 1000Hz 移動平順度。
+- **[Windows 轉 Mac 快捷鍵與滑鼠操作即時速查台](https://www.glidemac.com/zh-tw/tools/win-to-mac-shortcuts/)** — 按鍵即時對照 `Win+左右分割`、`Alt+Tab` 與 Glide 一筆手勢。
 
 ## Mac 外接滑鼠與視窗管理實用教學 & 比較
 
-- **[Mac 外接滑鼠滾輪獨立反向設定教學（絕不誤傷觸控板自然捲動）](https://www.glide-ai.fun/zh-tw/guides/mac-reverse-mouse-scroll/)**
-- **[Mac 版 Logi Options+ 無限轉圈且佔 300MB+ 記憶體？羅技 MX Master 輕量原生替代教學](https://www.glide-ai.fun/zh-tw/guides/logi-options-plus-alternative/)**
-- **[Mac mini M4 外接一般 PC 滑鼠與機械鍵盤開荒設定教學（免買 Magic Mouse）](https://www.glide-ai.fun/zh-tw/guides/mac-mini-m4-mouse-keyboard-setup/)**
-- **[雷蛇／羅技 GPW／PAW3395 電競滑鼠在 Mac 免裝 Synapse 與 G HUB 滿血 1000Hz 教學](https://www.glide-ai.fun/zh-tw/guides/gaming-mouse-on-mac-no-synapse/)**
-- **[Mac 視窗分割（21 種版面）與免螢幕錄影 Option+Tab 單視窗切換教學](https://www.glide-ai.fun/zh-tw/guides/mac-window-snapping-and-alt-tab/)**
-- **[羅技 MX Master／雷蛇滑鼠在 Mac 免裝臃腫驅動直接使用前後側鍵教學](https://www.glide-ai.fun/zh-tw/guides/mac-mouse-side-buttons/)**
-- **[一套取代四件套：Glide 妙劃 vs MOS + Rectangle + AltTab（省下 250MB+ 背景常駐）](https://www.glide-ai.fun/zh-tw/vs/mos-rectangle-alttab/)**
-- **[Mac Mouse Fix 替代評比：Glide vs Mac Mouse Fix 3、MOS 與 LinearMouse](https://www.glide-ai.fun/zh-tw/vs/mac-mouse-fix/)**
-- **[Mac 滑鼠手勢軟體評比：Glide vs WGestures、MacGesture 與 BetterTouchTool](https://www.glide-ai.fun/zh-tw/vs/wgestures-bettertouchtool/)**
-- **[完整歷史版本更新日誌（累計 49 個公開版本 · 最新 v1.1.48）](https://www.glide-ai.fun/zh-tw/changelog/)**
-- **[本機離線隱私說明、服務條款與 14 天無理由全額退款保障](https://www.glide-ai.fun/zh-tw/privacy/)**
+- **[Mac 外接滑鼠滾輪獨立反向設定教學（絕不誤傷觸控板自然捲動）](https://www.glidemac.com/zh-tw/guides/mac-reverse-mouse-scroll/)**
+- **[Mac 版 Logi Options+ 無限轉圈且佔 300MB+ 記憶體？羅技 MX Master 輕量原生替代教學](https://www.glidemac.com/zh-tw/guides/logi-options-plus-alternative/)**
+- **[Mac mini M4 外接一般 PC 滑鼠與機械鍵盤開荒設定教學（免買 Magic Mouse）](https://www.glidemac.com/zh-tw/guides/mac-mini-m4-mouse-keyboard-setup/)**
+- **[雷蛇／羅技 GPW／PAW3395 電競滑鼠在 Mac 免裝 Synapse 與 G HUB 滿血 1000Hz 教學](https://www.glidemac.com/zh-tw/guides/gaming-mouse-on-mac-no-synapse/)**
+- **[Mac 視窗分割（21 種版面）與免螢幕錄影 Option+Tab 單視窗切換教學](https://www.glidemac.com/zh-tw/guides/mac-window-snapping-and-alt-tab/)**
+- **[羅技 MX Master／雷蛇滑鼠在 Mac 免裝臃腫驅動直接使用前後側鍵教學](https://www.glidemac.com/zh-tw/guides/mac-mouse-side-buttons/)**
+- **[一套取代四件套：Glide 妙劃 vs MOS + Rectangle + AltTab（省下 250MB+ 背景常駐）](https://www.glidemac.com/zh-tw/vs/mos-rectangle-alttab/)**
+- **[Glide 妙劃 vs 羅技 Logi Options+ 輕量原生替代對比](https://www.glidemac.com/zh-tw/vs/logi-options-plus/)**
+- **[Glide 妙劃 vs Rectangle 視窗分割＋手勢一體化對比](https://www.glidemac.com/zh-tw/vs/rectangle/)**
+- **[Mac Mouse Fix 替代評比：Glide vs Mac Mouse Fix 3、MOS 與 LinearMouse](https://www.glidemac.com/zh-tw/vs/mac-mouse-fix/)**
+- **[Glide vs BetterMouse](https://www.glidemac.com/zh-tw/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/zh-tw/vs/linearmouse/)**
+- **[Mac 滑鼠手勢軟體評比：Glide vs WGestures、MacGesture 與 BetterTouchTool](https://www.glidemac.com/zh-tw/vs/wgestures-bettertouchtool/)**
+- **[官方 `.glidepack` 手勢配方庫](https://www.glidemac.com/zh-tw/presets/)** · **[媒體素材包與評測碼](https://www.glidemac.com/zh-tw/press/)**（[一鍵下載 ZIP](https://www.glidemac.com/press/glide-press-kit.zip)） · **[創作者推薦聯盟](https://www.glidemac.com/zh-tw/affiliates/)**
+- **[完整歷史版本更新日誌（累計 51 個公開版本 · 最新 v1.1.50）](https://www.glidemac.com/zh-tw/changelog/#v1.1.50)**
+- **[本機離線隱私說明、服務條款與 14 天無理由全額退款保障](https://www.glidemac.com/zh-tw/privacy/)**
 
 ## 免費功能與一次買斷說明
 
