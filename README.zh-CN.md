@@ -10,7 +10,7 @@
 
 Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 
-| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.50（四合一轻量原生） |
+| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.52（四合一轻量原生） |
 | :--- | :--- | :--- |
 | **外接鼠标滚轮单独反向与丝滑** | MOS / Scroll Reverser / Mac Mouse Fix | 只改外接鼠标滚轮方向，绝不误伤触控板自然滚动（永久免费）+ **滚轮丝滑滚动（60Hz 普通外接屏与 120Hz 屏幕皆顺滑，Pro）** |
 | **鼠标右键与触控板划线手势** | MacGesture / WGestures / BTT | 8 向、斜向与画圈手势（内置 `42+` 常用动作、实时轨迹提示、**3 秒免打扰试划画板**，核心永久免费） |
@@ -18,14 +18,14 @@ Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 | **鼠标中键、前后侧键与四角调音亮** | SensibleSideButtons / 300MB+ 厂商驱动 | 直用滚轮按压（中键）与大拇指前后侧键（对应侧键 3/4/5，一键前进/后退或按住划线）+ 屏幕四角拨滚轮调音量亮度（Pro） |
 | **后台内存与静置功耗** | 4–5 个后台应用共 ~250 MB+ | **常驻 `25–50 MB` · 待机静置 CPU `< 0.1%`** |
 
-## 下载安装与原地升级（v1.1.50 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下载安装与原地升级（v1.1.52 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
 ### 方式一：官网直链下载安装包（已通过 Apple 官方安全认证，下载双击即用（Developer ID 公证 & Ed25519 签名校验））
 
-- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `6.1 MB`**：[`Glide_v1.1.50_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.50_arm64.dmg)
-  - SHA-256: `95e4917b838eecb3265b0aa8c18577058a80c61c34b09482cd640c4e4d1dddfb`
-- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `12.4 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.50_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.50_universal.dmg)
-  - SHA-256: `49c4a06204c11b5bda455bf7ac92e03bdcff69531a3db75756119f6ef91d039b`
+- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `6.2 MB`**：[`Glide_v1.1.52_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.52_arm64.dmg)
+  - SHA-256: `39d5bc923dd77b68fb361e639782126ff2708fdf89ce84d331ecacb70ffe7103`
+- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `12.7 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.52_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.52_universal.dmg)
+  - SHA-256: `e931a8480ce0721ba88daf7eb6f85974f98687191bc9823169e077944fcbcfe1`
 
 ### 方式二：Homebrew Cask 安装（适合终端用户）
 
@@ -68,7 +68,7 @@ curl -fsSL https://glidemac.com/install.sh | bash
 - **[Glide 妙划 vs BetterMouse](https://www.glidemac.com/vs/bettermouse/)** · **[Glide 妙划 vs LinearMouse](https://www.glidemac.com/vs/linearmouse/)**
 - **[Mac 鼠标手势软件对比：Glide 妙划 vs WGestures、MacGesture 与 BetterTouchTool](https://www.glidemac.com/vs/wgestures-bettertouchtool/)**
 - **[官方 `.glidepack` 手势配方库](https://www.glidemac.com/presets/)** · **[媒体素材包与评测码](https://www.glidemac.com/press/)**（[一键打包下载 ZIP](https://www.glidemac.com/press/glide-press-kit.zip)） · **[创作者推荐联盟](https://www.glidemac.com/affiliates/)**
-- **[全部历史版本更新日志（累计 51 个版本 · 最新 v1.1.50）](https://www.glidemac.com/changelog/#v1.1.50)**
+- **[全部历史版本更新日志（累计 53 个版本 · 最新 v1.1.52）](https://www.glidemac.com/changelog/#v1.1.52)**
 - **[本机离线隐私说明、服务条款与 14 天无理由退款保障](https://www.glidemac.com/privacy/)**
 
 ## 免费功能与一次买断说明
