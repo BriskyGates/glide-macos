@@ -4,10 +4,10 @@
 
 > **專為外接螢幕與外接滑鼠 Mac 使用者打造（純原生開發，常駐記憶體 `25–50 MB`、待機 CPU `< 0.1%`）：** 用一套清爽軟體整合 8 向滑鼠與觸控板劃線手勢、外接滑鼠滾輪獨立反向與絲滑捲動（60Hz 一般螢幕與 120Hz 螢幕皆順滑）、21 種視窗拖邊／手勢分割 & 免螢幕錄影權限 `⌥+Tab` 單視窗切換器，以及無須安裝 300MB+ 原廠驅動的滾輪按壓與拇指前後側鍵。
 
-## 下載安裝與原地升級（v1.1.52 · 支援 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下載安裝與原地升級（v1.1.53 · 支援 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
-- **M 系列晶片輕量版（2020 年底後 M1–M4 電腦 / Apple Silicon）— `6.2 MB`（已通過 Apple 官方安全認證，下載雙擊即用（Developer ID 公證 & Ed25519 簽章校驗））**：[`Glide_v1.1.52_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.52_arm64.dmg)（SHA-256: `39d5bc923dd77b68fb361e639782126ff2708fdf89ce84d331ecacb70ffe7103`）
-- **全機種通用版（Intel 與 M1–M4 電腦皆可用 / Universal）— `12.7 MB`** *（不確定電腦型號直接選此項）*：[`Glide_v1.1.52_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.52_universal.dmg)（SHA-256: `e931a8480ce0721ba88daf7eb6f85974f98687191bc9823169e077944fcbcfe1`）
+- **M 系列晶片輕量版（2020 年底後 M1–M4 電腦 / Apple Silicon）— `6.2 MB`（已通過 Apple 官方安全認證，下載雙擊即用（Developer ID 公證 & Ed25519 簽章校驗））**：[`Glide_v1.1.53_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.53_arm64.dmg)（SHA-256: `f33c5e47072736ef7654ef7c0b5a18c80fe037249142e6a442fb9019d1896caf`）
+- **全機種通用版（Intel 與 M1–M4 電腦皆可用 / Universal）— `12.7 MB`** *（不確定電腦型號直接選此項）*：[`Glide_v1.1.53_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.53_universal.dmg)（SHA-256: `b964a97b52759788222139ace95b25d5c21b0f3ae74ef06da027d54afc7ff820`）
 - **Homebrew Cask 一行安裝**：`brew install --cask briskygates/tap/glide`
 - **終端機一行安裝／保留設定原地更新**：`curl -fsSL https://glidemac.com/install.sh | bash`
 
@@ -34,7 +34,7 @@
 - **[Glide vs BetterMouse](https://www.glidemac.com/zh-tw/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/zh-tw/vs/linearmouse/)**
 - **[Mac 滑鼠手勢軟體評比：Glide vs WGestures、MacGesture 與 BetterTouchTool](https://www.glidemac.com/zh-tw/vs/wgestures-bettertouchtool/)**
 - **[官方 `.glidepack` 手勢配方庫](https://www.glidemac.com/zh-tw/presets/)** · **[媒體素材包與評測碼](https://www.glidemac.com/zh-tw/press/)**（[一鍵下載 ZIP](https://www.glidemac.com/press/glide-press-kit.zip)） · **[創作者推薦聯盟](https://www.glidemac.com/zh-tw/affiliates/)**
-- **[完整歷史版本更新日誌（累計 53 個公開版本 · 最新 v1.1.52）](https://www.glidemac.com/zh-tw/changelog/#v1.1.52)**
+- **[完整歷史版本更新日誌（累計 54 個公開版本 · 最新 v1.1.53）](https://www.glidemac.com/zh-tw/changelog/#v1.1.53)**
 - **[本機離線隱私說明、服務條款與 14 天無理由全額退款保障](https://www.glidemac.com/zh-tw/privacy/)**
 
 ## 免費功能與一次買斷說明
