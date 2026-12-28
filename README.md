@@ -10,7 +10,7 @@ Most external-mouse and Windows-to-Mac users end up installing **4–5 separate 
 
 Glide brings all four everyday workflows together in **one clean native Mac app**:
 
-| Capability | Typical 4-App Mac Setup | Glide v1.1.65 (4-in-1 Native App) |
+| Capability | Typical 4-App Mac Setup | Glide v1.1.66 (4-in-1 Native App) |
 | :--- | :--- | :--- |
 | **External Mouse Wheel Inversion** | MOS / Scroll Reverser / Mac Mouse Fix | Separate external wheel inversion (free forever; keeps MacBook Trackpad & Magic Mouse natural) + **silky smooth scrolling on 60Hz & 120Hz displays (Pro)** |
 | **Mouse & Trackpad Gestures** | MacGesture / WGestures / BetterTouchTool | 8-way, diagonal & circle gestures (`42+` actions, live stroke preview, **3-Second Safe Practice Pad**, free core) |
@@ -18,14 +18,14 @@ Glide brings all four everyday workflows together in **one clean native Mac app*
 | **Wheel-Click & Thumb Side Buttons** | SensibleSideButtons / 300MB+ Logi Options+ | Ready-to-use Wheel-Click (Middle) & Rear/Front Thumb Side Buttons (Button 3/4/5) + hold-to-draw + 4-corner wheel volume/brightness (Pro) |
 | **Memory & Standby CPU** | ~250 MB+ across 4–5 background apps | **`25–50 MB` total RAM · `< 0.1%` idle CPU** |
 
-## Quick Install (v1.1.65 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
+## Quick Install (v1.1.66 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
 
 ### Option 1: Direct DMG Download (Apple Security Verified · Ready to Open (Developer ID Notarized & Ed25519 Signed))
 
-- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `6.8 MB`**: [`Glide_v1.1.65_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.65_arm64.dmg)
-  - SHA-256: `515b82723f741c367e868d44ee153be90ee69383ca85b767c2eba268060c553d`
-- **All-Macs Build (Intel & M1–M4 Universal) — `13.8 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.65_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.65_universal.dmg)
-  - SHA-256: `66b8213083d9065a764194532c576eaa879893f88aa12e16f7f2a80e711b04d4`
+- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `6.8 MB`**: [`Glide_v1.1.66_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_arm64.dmg)
+  - SHA-256: `7fd82eabecab0483c3e5964a36e5947a0a269ae72a4f62704a75ef5d6395a52a`
+- **All-Macs Build (Intel & M1–M4 Universal) — `13.8 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.66_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_universal.dmg)
+  - SHA-256: `9fb62d672aa16440a9185aa58bc24a44b4caee22d91a54900ded1b93246c4319`
 
 ### Option 2: Homebrew Cask
 
@@ -70,7 +70,7 @@ Test your mouse hardware directly in your browser with zero uploads and export a
 - **[Glide vs BetterMouse](https://www.glidemac.com/en/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/en/vs/linearmouse/)**
 - **[Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glidemac.com/en/vs/wgestures-bettertouchtool/)** — Protects normal right-clicks, imports legacy gesture backups, and supports trackpad strokes.
 - **[Official `.glidepack` Gesture Presets](https://www.glidemac.com/en/presets/)** · **[Press Kit & Reviewer Codes](https://www.glidemac.com/en/press/)** ([Direct ZIP](https://www.glidemac.com/press/glide-press-kit.zip)) · **[Creator Affiliates](https://www.glidemac.com/en/affiliates/)**
-- **[Full Changelog & Release Notes (66 Releases, Latest v1.1.65)](https://www.glidemac.com/en/changelog/#v1.1.65)**
+- **[Full Changelog & Release Notes (67 Releases, Latest v1.1.66)](https://www.glidemac.com/en/changelog/#v1.1.66)**
 - **[100% On-Device Privacy & 14-Day Refund Guarantee](https://www.glidemac.com/en/privacy/)**
 
 ## Pricing & Free Tier
