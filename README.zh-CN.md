@@ -10,7 +10,7 @@
 
 Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 
-| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.53（四合一轻量原生） |
+| 核心日常场景 | 传统装 4–5 款软件凑齐 | Glide 妙划 v1.1.65（四合一轻量原生） |
 | :--- | :--- | :--- |
 | **外接鼠标滚轮单独反向与丝滑** | MOS / Scroll Reverser / Mac Mouse Fix | 只改外接鼠标滚轮方向，绝不误伤触控板自然滚动（永久免费）+ **滚轮丝滑滚动（60Hz 普通外接屏与 120Hz 屏幕皆顺滑，Pro）** |
 | **鼠标右键与触控板划线手势** | MacGesture / WGestures / BTT | 8 向、斜向与画圈手势（内置 `42+` 常用动作、实时轨迹提示、**3 秒免打扰试划画板**，核心永久免费） |
@@ -18,14 +18,14 @@ Glide 把每天最高频的四件事装进**同一个轻量原生应用**：
 | **鼠标中键、前后侧键与四角调音亮** | SensibleSideButtons / 300MB+ 厂商驱动 | 直用滚轮按压（中键）与大拇指前后侧键（对应侧键 3/4/5，一键前进/后退或按住划线）+ 屏幕四角拨滚轮调音量亮度（Pro） |
 | **后台内存与静置功耗** | 4–5 个后台应用共 ~250 MB+ | **常驻 `25–50 MB` · 待机静置 CPU `< 0.1%`** |
 
-## 下载安装与原地升级（v1.1.53 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下载安装与原地升级（v1.1.65 · 支持 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
 ### 方式一：官网直链下载安装包（已通过 Apple 官方安全认证，下载双击即用（Developer ID 公证 & Ed25519 签名校验））
 
-- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `6.2 MB`**：[`Glide_v1.1.53_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.53_arm64.dmg)
-  - SHA-256: `f33c5e47072736ef7654ef7c0b5a18c80fe037249142e6a442fb9019d1896caf`
-- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `12.7 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.53_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.53_universal.dmg)
-  - SHA-256: `b964a97b52759788222139ace95b25d5c21b0f3ae74ef06da027d54afc7ff820`
+- **M 系列芯片轻量版（2020 年底后 M1 / M2 / M3 / M4 电脑 / Apple Silicon）— `6.8 MB`**：[`Glide_v1.1.65_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.65_arm64.dmg)
+  - SHA-256: `515b82723f741c367e868d44ee153be90ee69383ca85b767c2eba268060c553d`
+- **全机型通用版（Intel 与 M1–M4 电脑皆可用 / Universal）— `13.8 MB`** *（不确定电脑型号点这个一定能用）*：[`Glide_v1.1.65_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.65_universal.dmg)
+  - SHA-256: `66b8213083d9065a764194532c576eaa879893f88aa12e16f7f2a80e711b04d4`
 
 ### 方式二：Homebrew Cask 安装（适合终端用户）
 
@@ -43,7 +43,7 @@ brew install --cask briskygates/tap/glide-mac
 curl -fsSL https://glidemac.com/install.sh | bash
 ```
 
-## 免费在线鼠标体检实验室（5 款网页直开工具，免安装零上传）
+## 免费在线鼠标体检实验室（6 款网页直开工具，免安装零上传）
 
 不确定鼠标连点、侧键没反应或滚轮回跳是鼠标坏了还是 Mac 设置问题？浏览器打开 3 秒即可自测并保存报告图：
 
@@ -51,6 +51,7 @@ curl -fsSL https://glidemac.com/install.sh | bash
 - **[鼠标自己双击连点（<50ms）与按住拖拽断触检测](https://www.glidemac.com/tools/double-click-test/)** — 3 秒分辨微动金属片老化连点与拖拽中途松脱。
 - **[滚轮往回乱跳检测 & 丝滑滚动对比台](https://www.glidemac.com/tools/scroll-wheel-test/)** — 检测滚轮编码器积灰回跳，并同屏直观对比普通顿挫滚轮与丝滑滚动。
 - **[鼠标移动平滑度与回报率（Hz）实时波形测试](https://www.glidemac.com/tools/polling-rate-test/)** — 直观对比蓝牙 125Hz 与无线接收器 500Hz / 1000Hz 的顺滑差距。
+- **[鼠标 DPI 在线测算与有效灵敏度分析](https://www.glidemac.com/tools/dpi-test/)** — 配合实体直尺拖动 1 英寸或 5 厘米估算有效 DPI，核对板载档位与 macOS 指针加速。
 - **[Windows 转 Mac 快捷键与鼠标操作速查台](https://www.glidemac.com/tools/win-to-mac-shortcuts/)** — 按下熟悉的 Windows 组合键，立刻看到对应的 Mac 按法与 Glide 一划手势。
 
 ## Mac 外接鼠标与窗口效率实用指南
@@ -59,6 +60,7 @@ curl -fsSL https://glidemac.com/install.sh | bash
 - **[Mac 版 Logi Options+ 无限转圈且占 300MB+ 内存？罗技鼠标轻量原生替代方案](https://www.glidemac.com/guides/logi-options-plus-alternative/)**
 - **[Mac mini M4 外接普通 PC 鼠标与机械键盘 3 分钟开荒设置指南](https://www.glidemac.com/guides/mac-mini-m4-mouse-keyboard-setup/)**
 - **[雷蛇 / 罗技 GPW / 3395 游戏鼠标在 Mac 免装 Synapse 与 G HUB 满血 1000Hz 指南](https://www.glidemac.com/guides/gaming-mouse-on-mac-no-synapse/)**
+- **[Razer Synapse Mac 与 Logitech G HUB 轻量免驱替代方案（中键/侧键/关闭加速）](https://www.glidemac.com/guides/razer-synapse-mac-alternative/)**
 - **[Mac 21 种窗口拖边/手势分屏与免录屏 Option+Tab 切窗完整教程](https://www.glidemac.com/guides/mac-window-snapping-and-alt-tab/)**
 - **[罗技 / 雷蛇 / 办公鼠标在 Mac 上不装臃肿驱动直接用前后侧键教程](https://www.glidemac.com/guides/mac-mouse-side-buttons/)**
 - **[一个轻量软件替代 MOS + Rectangle + AltTab + 侧键四件套实测对比](https://www.glidemac.com/vs/mos-rectangle-alttab/)**
@@ -68,11 +70,11 @@ curl -fsSL https://glidemac.com/install.sh | bash
 - **[Glide 妙划 vs BetterMouse](https://www.glidemac.com/vs/bettermouse/)** · **[Glide 妙划 vs LinearMouse](https://www.glidemac.com/vs/linearmouse/)**
 - **[Mac 鼠标手势软件对比：Glide 妙划 vs WGestures、MacGesture 与 BetterTouchTool](https://www.glidemac.com/vs/wgestures-bettertouchtool/)**
 - **[官方 `.glidepack` 手势配方库](https://www.glidemac.com/presets/)** · **[媒体素材包与评测码](https://www.glidemac.com/press/)**（[一键打包下载 ZIP](https://www.glidemac.com/press/glide-press-kit.zip)） · **[创作者推荐联盟](https://www.glidemac.com/affiliates/)**
-- **[全部历史版本更新日志（累计 54 个版本 · 最新 v1.1.53）](https://www.glidemac.com/changelog/#v1.1.53)**
+- **[全部历史版本更新日志（累计 66 个版本 · 最新 v1.1.65）](https://www.glidemac.com/changelog/#v1.1.65)**
 - **[本机离线隐私说明、服务条款与 14 天无理由退款保障](https://www.glidemac.com/privacy/)**
 
 ## 免费功能与一次买断说明
 
-- **免注册即享 14 天完整 Pro 试用**：下载打开直接体验全部功能，无需绑定邮箱或银行卡。
+- **免注册即享 14 个「实际使用日」完整 Pro 试用（不用不扣天）**：下载打开直接体验全部功能，不开软件的日子不消耗试用天数，无需绑定邮箱或银行卡。
 - **基础核心永久免费**：到期后 8 向与画圈右键手势、停顿 0.2 秒罗盘提示、外接鼠标滚轮独立反向、全部 21 种窗口分屏、免录屏 `Option+Tab` 切窗器、脚本动作与一键导入旧版手势备份（含 `.glideconfig` / WGestures / xGestures）**永久免费不锁死**。
 - **一次买断终身解锁 Pro（拒绝按月订阅）**：解锁滚轮丝滑滚动、滚轮按压与拇指前后侧键自定义动作/划线、屏幕四角滚轮调音亮、按软件专属规则与自配密钥 AI 动作，支持设置内自助换机解绑，享 14 天无理由全额退款。
