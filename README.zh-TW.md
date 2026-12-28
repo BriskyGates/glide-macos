@@ -2,12 +2,12 @@
 
 [**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**繁體中文官網**](https://www.glidemac.com/zh-tw/) · [**線上試劃手勢畫板**](https://www.glidemac.com/zh-tw/#playground) · [**免費滑鼠線上體檢**](https://www.glidemac.com/zh-tw/tools/mouse-test/)
 
-> **專為外接螢幕與外接滑鼠 Mac 使用者打造（純原生開發，常駐記憶體 `25–50 MB`、待機 CPU `< 0.1%`）：** 用一套清爽軟體整合 8 向滑鼠與觸控板劃線手勢、外接滑鼠滾輪獨立反向與絲滑捲動（60Hz 一般螢幕與 120Hz 螢幕皆順滑）、21 種視窗拖邊／手勢分割 & 免螢幕錄影權限 `⌥+Tab` 單視窗切換器，以及無須安裝 300MB+ 原廠驅動的滾輪按壓與拇指前後側鍵。
+> **專為外接螢幕與外接滑鼠 Mac 使用者打造（純原生開發，常駐記憶體 `25–50 MB`、待機 CPU `< 0.1%`）：** 用一套清爽軟體整合 8 向滑鼠與觸控板劃線手勢、外接滑鼠滾輪獨立反向與絲滑捲動（60Hz 一般螢幕與 120Hz 螢幕皆順滑）、21 種視窗拖邊／手勢分割 & 免螢幕錄影權限 `⌥+Tab` 單視窗切換器，以及無須安裝 原廠驅動的滾輪按壓與拇指前後側鍵。
 
-## 下載安裝與原地升級（v1.1.66 · 支援 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
+## 下載安裝與原地升級（v1.1.67 · 支援 macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe）
 
-- **M 系列晶片輕量版（2020 年底後 M1–M4 電腦 / Apple Silicon）— `6.8 MB`（已通過 Apple 官方安全認證，下載雙擊即用（Developer ID 公證 & Ed25519 簽章校驗））**：[`Glide_v1.1.66_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_arm64.dmg)（SHA-256: `7fd82eabecab0483c3e5964a36e5947a0a269ae72a4f62704a75ef5d6395a52a`）
-- **全機種通用版（Intel 與 M1–M4 電腦皆可用 / Universal）— `13.8 MB`** *（不確定電腦型號直接選此項）*：[`Glide_v1.1.66_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_universal.dmg)（SHA-256: `9fb62d672aa16440a9185aa58bc24a44b4caee22d91a54900ded1b93246c4319`）
+- **M 系列晶片輕量版（2020 年底後 M1–M4 電腦 / Apple Silicon）— `6.8 MB`（已通過 Apple 官方安全認證，下載雙擊即用（Developer ID 公證 & Ed25519 簽章校驗））**：[`Glide_v1.1.67_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.67_arm64.dmg)（SHA-256: `13e240b75f3d64df2507e4fa722dbf3ca1bdc5654d5b16159c867e4988d82a20`）
+- **全機種通用版（Intel 與 M1–M4 電腦皆可用 / Universal）— `13.9 MB`** *（不確定電腦型號直接選此項）*：[`Glide_v1.1.67_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.67_universal.dmg)（SHA-256: `1dac10c6e51ba07e0948901c016c3775de2e26f3d102552005f710339857bbe7`）
 - **Homebrew Cask 一行安裝**：`brew install --cask briskygates/tap/glide`
 - **終端機一行安裝／保留設定原地更新**：`curl -fsSL https://glidemac.com/install.sh | bash`
 
@@ -23,7 +23,7 @@
 ## Mac 外接滑鼠與視窗管理實用教學 & 比較
 
 - **[Mac 外接滑鼠滾輪獨立反向設定教學（絕不誤傷觸控板自然捲動）](https://www.glidemac.com/zh-tw/guides/mac-reverse-mouse-scroll/)**
-- **[Mac 版 Logi Options+ 無限轉圈且佔 300MB+ 記憶體？羅技 MX Master 輕量原生替代教學](https://www.glidemac.com/zh-tw/guides/logi-options-plus-alternative/)**
+- **[Mac 版 Logi Options+ 無限轉圈且佔 記憶體？羅技 MX Master 輕量原生替代教學](https://www.glidemac.com/zh-tw/guides/logi-options-plus-alternative/)**
 - **[Mac mini M4 外接一般 PC 滑鼠與機械鍵盤開荒設定教學（免買 Magic Mouse）](https://www.glidemac.com/zh-tw/guides/mac-mini-m4-mouse-keyboard-setup/)**
 - **[雷蛇／羅技 GPW／PAW3395 電競滑鼠在 Mac 免裝 Synapse 與 G HUB 滿血 1000Hz 教學](https://www.glidemac.com/zh-tw/guides/gaming-mouse-on-mac-no-synapse/)**
 - **[Razer Synapse Mac 與 Logitech G HUB 輕量免驅替代方案（中鍵／側鍵／關閉加速）](https://www.glidemac.com/zh-tw/guides/razer-synapse-mac-alternative/)**
@@ -36,9 +36,11 @@
 - **[Glide vs BetterMouse](https://www.glidemac.com/zh-tw/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/zh-tw/vs/linearmouse/)**
 - **[Mac 滑鼠手勢軟體評比：Glide vs WGestures、MacGesture 與 BetterTouchTool](https://www.glidemac.com/zh-tw/vs/wgestures-bettertouchtool/)**
 - **[官方 `.glidepack` 手勢配方庫](https://www.glidemac.com/zh-tw/presets/)** · **[媒體素材包與評測碼](https://www.glidemac.com/zh-tw/press/)**（[一鍵下載 ZIP](https://www.glidemac.com/press/glide-press-kit.zip)） · **[創作者推薦聯盟](https://www.glidemac.com/zh-tw/affiliates/)**
-- **[完整歷史版本更新日誌（累計 67 個公開版本 · 最新 v1.1.66）](https://www.glidemac.com/zh-tw/changelog/#v1.1.66)**
+- **[完整歷史版本更新日誌（累計 68 個公開版本 · 最新 v1.1.67）](https://www.glidemac.com/zh-tw/changelog/#v1.1.67)**
 - **[本機離線隱私說明、服務條款與 14 天無理由全額退款保障](https://www.glidemac.com/zh-tw/privacy/)**
 
 ## 免費功能與一次買斷說明
 
-免註冊安裝即享 **14 個「實際使用日」完整 Pro 體驗（不用不扣天）**（內建 **3 秒免打擾試劃畫板** 安心練手）；期滿後基礎 8 向與畫圈右鍵手勢、外接滑鼠滾輪獨立反向、全部 21 種視窗分割、免螢幕錄影 `Option+Tab` 切窗器與一鍵匯入舊版手勢備份（含 `.glideconfig` / WGestures / xGestures）**永久免費**；滾輪絲滑捲動、滾輪按壓與前後側鍵動作、四角滾輪調音亮與分應用規則採**一次買斷制（零訂閱）**，並享 14 天無理由退款保障。
+免註冊即可免費試用 Pro 14 天，期滿不自動扣款。已安裝者保留原試用規則。期滿後基礎 8 向與畫圈右鍵手勢、外接滑鼠滾輪獨立反向、全部 21 種視窗分割、預設免螢幕錄影 `Option+Tab` 切窗器與一鍵匯入舊版手勢備份（含 `.glideconfig` / WGestures / xGestures）**永久免費**；滾輪絲滑捲動、滾輪按壓與前後側鍵動作、四角滾輪調音亮與分應用規則採**一次買斷制（零訂閱）**，並享 14 天無理由退款保障。
+
+**新購授權** · 早鳥版（US$9.90 / 3 台 Mac）與極客版（US$24.90 / 5 台 Mac）含終身大版本更新。標準版（US$14.90 / 3 台 Mac）含 2 年大版本更新，期滿後可永久使用屆時版本。原訂單權益不變。

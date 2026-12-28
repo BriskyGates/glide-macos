@@ -52,7 +52,7 @@ Enabled by default in **Windows → Window Snapping**: when you are working insi
 
 macOS's built-in `⌘ + Tab` only switches between applications, hiding individual windows of the same app. Open **Windows → Window Switcher** to enable Glide's per-window switcher:
 
-- **Zero Screen Recording Permission Required:** Displays crisp native app icons, window titles, and keyboard filter search using standard Accessibility APIs—so macOS will never nag you with monthly Screen Recording authorization dialogs.
+- **No Screen Recording permission for the default view (live thumbnails require it):** Displays crisp native app icons, window titles, and keyboard filter search using standard Accessibility APIs—so macOS will never nag you with monthly Screen Recording authorization dialogs.
 - **Multiple Launch Triggers:** Open with `Option + Tab`, right-click stroke `↓`, or a mapped Middle/Side mouse button.
 - **Safe Minimized Window Handling (`v1.1.67`):** Directly restore or safely close explicitly selected minimized windows from the switcher. If an app prevents closing a window while minimized, Glide asks you to restore it first rather than accidentally closing another window of the same app.
 

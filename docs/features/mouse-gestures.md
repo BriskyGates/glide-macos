@@ -84,7 +84,7 @@ Open **Gestures → Practice** (or use the quick **Gesture practice area** on **
 
 ## Per-App Profiles & Starter Templates
 
-In **Gestures → Rules**, the app selector at the top lets you tailor gestures per application (Pro feature; included in your 14 active-day trial):
+In **Gestures → Rules**, the app selector at the top lets you tailor gestures per application (Pro feature; included in your 14-day trial):
 
 - **Included Starter Profiles:** Finder, Safari, Google Chrome, Arc, QSpace Pro, Visual Studio Code, Cursor, Xcode, and Antigravity IDE.
   - *Example:* In **Finder**, `←` steps up to the parent folder (`⌘ ↑`), `→` opens the selected folder (`⌘ ↓`), and `↑↓` toggles hidden files (`⌘ ⇧ .`).

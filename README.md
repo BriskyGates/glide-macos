@@ -6,26 +6,26 @@
 
 ## Why Glide Instead of Running 4 Separate Background Apps?
 
-Most external-mouse and Windows-to-Mac users end up installing **4–5 separate utilities** at once (a scroll reverser, a window snapper, a window switcher, plus a side-button helper or 300 MB+ OEM driver). Running multiple background input utilities simultaneously consumes **250 MB+ RAM** and can cause scroll stutter, missed clicks, or post-sleep freezes.
+Most external-mouse and Windows-to-Mac users end up installing **4–5 separate utilities** at once (a scroll reverser, a window snapper, a window switcher, plus a side-button helper or OEM driver). Running multiple background input utilities simultaneously consumes **250 MB+ RAM** and can cause scroll stutter, missed clicks, or post-sleep freezes.
 
 Glide brings all four everyday workflows together in **one clean native Mac app**:
 
-| Capability | Typical 4-App Mac Setup | Glide v1.1.66 (4-in-1 Native App) |
+| Capability | Typical 4-App Mac Setup | Glide v1.1.67 (4-in-1 Native App) |
 | :--- | :--- | :--- |
 | **External Mouse Wheel Inversion** | MOS / Scroll Reverser / Mac Mouse Fix | Separate external wheel inversion (free forever; keeps MacBook Trackpad & Magic Mouse natural) + **silky smooth scrolling on 60Hz & 120Hz displays (Pro)** |
 | **Mouse & Trackpad Gestures** | MacGesture / WGestures / BetterTouchTool | 8-way, diagonal & circle gestures (`42+` actions, live stroke preview, **3-Second Safe Practice Pad**, free core) |
 | **Window Snapping & Window Switcher** | Rectangle / Magnet + AltTab | Drag-to-edge, gesture snapping & classic `Control+Option` hotkeys (`21` layouts, free) + Zero-Screen-Recording `⌥+Tab` Window Switcher (free) |
-| **Wheel-Click & Thumb Side Buttons** | SensibleSideButtons / 300MB+ Logi Options+ | Ready-to-use Wheel-Click (Middle) & Rear/Front Thumb Side Buttons (Button 3/4/5) + hold-to-draw + 4-corner wheel volume/brightness (Pro) |
+| **Wheel-Click & Thumb Side Buttons** | SensibleSideButtons / Logi Options+ | Ready-to-use Wheel-Click (Middle) & Rear/Front Thumb Side Buttons (Button 3/4/5) + hold-to-draw + 4-corner wheel volume/brightness (Pro) |
 | **Memory & Standby CPU** | ~250 MB+ across 4–5 background apps | **`25–50 MB` total RAM · `< 0.1%` idle CPU** |
 
-## Quick Install (v1.1.66 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
+## Quick Install (v1.1.67 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe)
 
 ### Option 1: Direct DMG Download (Apple Security Verified · Ready to Open (Developer ID Notarized & Ed25519 Signed))
 
-- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `6.8 MB`**: [`Glide_v1.1.66_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_arm64.dmg)
-  - SHA-256: `7fd82eabecab0483c3e5964a36e5947a0a269ae72a4f62704a75ef5d6395a52a`
-- **All-Macs Build (Intel & M1–M4 Universal) — `13.8 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.66_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_universal.dmg)
-  - SHA-256: `9fb62d672aa16440a9185aa58bc24a44b4caee22d91a54900ded1b93246c4319`
+- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `6.8 MB`**: [`Glide_v1.1.67_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.67_arm64.dmg)
+  - SHA-256: `13e240b75f3d64df2507e4fa722dbf3ca1bdc5654d5b16159c867e4988d82a20`
+- **All-Macs Build (Intel & M1–M4 Universal) — `13.9 MB`** *(choose this if you are unsure which Mac you have)*: [`Glide_v1.1.67_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.67_universal.dmg)
+  - SHA-256: `1dac10c6e51ba07e0948901c016c3775de2e26f3d102552005f710339857bbe7`
 
 ### Option 2: Homebrew Cask
 
@@ -57,7 +57,7 @@ Test your mouse hardware directly in your browser with zero uploads and export a
 ## Deep-Dive macOS Mouse & Window Guides
 
 - **[How to Reverse External Mouse Scroll on Mac Without Reversing Trackpad](https://www.glidemac.com/en/guides/mac-reverse-mouse-scroll/)** — Separate mouse & trackpad scroll directions + smooth scrolling on 60Hz/120Hz monitors.
-- **[Logi Options+ Stuck Loading on Mac? Lightweight Native Alternative for MX Master](https://www.glidemac.com/en/guides/logi-options-plus-alternative/)** — Replace 300MB+ background agents that hang after sleep with one 25–50 MB native process.
+- **[Logi Options+ Stuck Loading on Mac? Lightweight Native Alternative for MX Master](https://www.glidemac.com/en/guides/logi-options-plus-alternative/)** — Replace background agents that hang after sleep with one 25–50 MB native process.
 - **[Mac mini M4 PC Mouse & Mechanical Keyboard Setup Guide (Skip Magic Mouse)](https://www.glidemac.com/en/guides/mac-mini-m4-mouse-keyboard-setup/)** — 3-minute setup for wheel direction, thumb side buttons, Win/Alt modifiers, and 21 snap layouts.
 - **[Run Razer, Logitech GPW & PAW3395 Gaming Mice at 1000Hz on Mac Without Synapse or G HUB](https://www.glidemac.com/en/guides/gaming-mouse-on-mac-no-synapse/)** — Keep onboard DPI & 1000Hz wireless polling with driverless side buttons and Game Mode bypass.
 - **[Razer Synapse Mac & Logitech G HUB Lightweight Native Alternative](https://www.glidemac.com/en/guides/razer-synapse-mac-alternative/)** — Keep onboard DPI on Apple Silicon Mac and unlock middle click, thumb side buttons, and 1:1 mouse feel without bloatware.
@@ -70,14 +70,16 @@ Test your mouse hardware directly in your browser with zero uploads and export a
 - **[Glide vs BetterMouse](https://www.glidemac.com/en/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/en/vs/linearmouse/)**
 - **[Best Native WGestures, StrokeIt & BetterTouchTool Alternative for Mac](https://www.glidemac.com/en/vs/wgestures-bettertouchtool/)** — Protects normal right-clicks, imports legacy gesture backups, and supports trackpad strokes.
 - **[Official `.glidepack` Gesture Presets](https://www.glidemac.com/en/presets/)** · **[Press Kit & Reviewer Codes](https://www.glidemac.com/en/press/)** ([Direct ZIP](https://www.glidemac.com/press/glide-press-kit.zip)) · **[Creator Affiliates](https://www.glidemac.com/en/affiliates/)**
-- **[Full Changelog & Release Notes (67 Releases, Latest v1.1.66)](https://www.glidemac.com/en/changelog/#v1.1.66)**
+- **[Full Changelog & Release Notes (68 Releases, Latest v1.1.67)](https://www.glidemac.com/en/changelog/#v1.1.67)**
 - **[100% On-Device Privacy & 14-Day Refund Guarantee](https://www.glidemac.com/en/privacy/)**
 
 ## Pricing & Free Tier
 
-- **14-Active-Day Full Pro Trial** out of the box (only days you actually open Glide count; unused days never expire, no sign-up or credit card required).
+- **14-day full Pro trial**. No account, card or automatic charge. Existing installs keep their original trial terms.
 - **Core Forever-Free Tier**: 8-way & circle right-click gestures, 0.2s hold compass, separate external mouse wheel inversion, all 21 window snap layouts, `Option+Tab` per-window switcher, Shell/AppleScript actions, and one-click legacy gesture backup import (`.glideconfig` / WGestures / xGestures) stay free forever.
-- **One-Time Lifetime Pro Buyout (Zero Subscriptions)**: Unlocks silky smooth scrolling, Wheel-Click & Thumb Back/Forward Side Buttons (Button 3/4/5) + hold-to-draw, 4-corner wheel volume/brightness, per-app profiles, external pointer speed, and optional own-key AI—backed by a 14-day money-back guarantee.
+- **Pro (one-time purchase)**: Unlocks silky smooth scrolling, Wheel-Click & Thumb Back/Forward Side Buttons (Button 3/4/5) + hold-to-draw, 4-corner wheel volume/brightness, per-app profiles, external pointer speed, and optional own-key AI—backed by a 14-day money-back guarantee.
+
+**New licenses** · Early Bird ($9.90 / 3 Macs) and Geek ($24.90 / 5 Macs) include all future major updates. Standard ($14.90 / 3 Macs) includes 2 years of major updates. Keep your last eligible version forever. Existing purchases retain their original terms.
 
 ## Feedback & Bug Reports
 

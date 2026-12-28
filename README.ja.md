@@ -2,12 +2,12 @@
 
 [**English**](./README.md) · [**简体中文**](./README.zh-CN.md) · [**繁體中文**](./README.zh-TW.md) · [**日本語**](./README.ja.md) | [**日本語公式サイト**](https://www.glidemac.com/ja/) · [**ブラウザお試しデモ**](https://www.glidemac.com/ja/#playground) · [**無料マウスオンライン診断**](https://www.glidemac.com/ja/tools/mouse-test/)
 
-> **4〜5本のMac常駐アプリを1つの軽量ネイティブアプリ（常駐メモリ `25–50 MB`・待機CPU `< 0.1%`）に統合：** 右ドラッグ＆トラックパッドジェスチャー（**3秒お試しの練習パッド**内蔵） ＋ 外付けマウスのみのホイール個別反転＆滑らかスクロール（60Hz / 120Hz モニター両対応） ＋ 21種類の画面分割＆画面収録権限不要の `⌥+Tab` ウィンドウ切替 ＋ 300MB超のメーカー製ドライバ不要で使えるホイール押下＆親指の前後サイドボタン。
+> **4〜5本のMac常駐アプリを1つの軽量ネイティブアプリ（常駐メモリ `25–50 MB`・待機CPU `< 0.1%`）に統合：** 右ドラッグ＆トラックパッドジェスチャー（**3秒お試しの練習パッド**内蔵） ＋ 外付けマウスのみのホイール個別反転＆滑らかスクロール（60Hz / 120Hz モニター両対応） ＋ 21種類の画面分割＆画面収録権限不要の `⌥+Tab` ウィンドウ切替 ＋ メーカー製ドライバ不要で使えるホイール押下＆親指の前後サイドボタン。
 
-## ダウンロードと導入方法（v1.1.66 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
+## ダウンロードと導入方法（v1.1.67 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
 
-- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `6.8 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.66_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_arm64.dmg)（SHA-256: `7fd82eabecab0483c3e5964a36e5947a0a269ae72a4f62704a75ef5d6395a52a`）
-- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `13.8 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.66_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.66_universal.dmg)（SHA-256: `9fb62d672aa16440a9185aa58bc24a44b4caee22d91a54900ded1b93246c4319`）
+- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `6.8 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.67_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.67_arm64.dmg)（SHA-256: `13e240b75f3d64df2507e4fa722dbf3ca1bdc5654d5b16159c867e4988d82a20`）
+- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `13.9 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.67_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.67_universal.dmg)（SHA-256: `1dac10c6e51ba07e0948901c016c3775de2e26f3d102552005f710339857bbe7`）
 - **Homebrew Cask 導入**：`brew install --cask briskygates/tap/glide`
 - **ターミナル1行導入・設定を保ったまま安全更新**：`curl -fsSL https://glidemac.com/install.sh | bash`
 
@@ -23,7 +23,7 @@
 ## Mac 外付けマウス・画面整理ガイド＆徹底比較
 
 - **[Macで外付けマウスのスクロール方向だけ反転し、トラックパッドは自然のまま維持する方法](https://www.glidemac.com/ja/guides/mac-reverse-mouse-scroll/)**
-- **[Mac版 Logi Options+ が無限ロードで起動しない・300MB超で重い時の軽量ネイティブ代替ガイド](https://www.glidemac.com/ja/guides/logi-options-plus-alternative/)**
+- **[Mac版 Logi Options+ が無限ロードで起動しない・で重い時の軽量ネイティブ代替ガイド](https://www.glidemac.com/ja/guides/logi-options-plus-alternative/)**
 - **[M4 Mac mini にWindows用マウスとメカニカルキーボードを繋ぐ最適初期設定ガイド](https://www.glidemac.com/ja/guides/mac-mini-m4-mouse-keyboard-setup/)**
 - **[Razer・G PRO (GPW)・PAW3395 ゲーミングマウスをMacでSynapse／G HUBなし・1000Hzで使う方法](https://www.glidemac.com/ja/guides/gaming-mouse-on-mac-no-synapse/)**
 - **[Razer Synapse Mac・Logicool G HUB の軽量ネイティブ代替ガイド（中クリック・加速オフ）](https://www.glidemac.com/ja/guides/razer-synapse-mac-alternative/)**
@@ -36,9 +36,11 @@
 - **[Glide vs BetterMouse](https://www.glidemac.com/ja/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/ja/vs/linearmouse/)**
 - **[Mac マウス＆トラックパッドジェスチャー比較：Glide vs BetterTouchTool・MacGesture・WGestures](https://www.glidemac.com/ja/vs/wgestures-bettertouchtool/)**
 - **[公式 `.glidepack` ジェスチャーレシピ](https://www.glidemac.com/ja/presets/)** · **[プレスキット＆レビュー用コード](https://www.glidemac.com/ja/press/)**（[ZIP 一括DL](https://www.glidemac.com/press/glide-press-kit.zip)） · **[クリエイター紹介プログラム](https://www.glidemac.com/ja/affiliates/)**
-- **[更新履歴・リリースノート一覧（全 67 バージョン · 最新 v1.1.66）](https://www.glidemac.com/ja/changelog/#v1.1.66)**
+- **[更新履歴・リリースノート一覧（全 68 バージョン · 最新 v1.1.67）](https://www.glidemac.com/ja/changelog/#v1.1.67)**
 - **[端末内完結のプライバシー設計・利用規約・14日間全額返金保証](https://www.glidemac.com/ja/privacy/)**
 
 ## 無料プランと買い切りライセンス
 
-登録不要で **使った日だけカウントされる 14 稼働日すべての Pro 機能を無料試用**（起動しない日は減りません）できます。試用終了後も基本8方向・円形ジェスチャー、外付けマウスホイールの個別反転、全21種の画面分割、画面収録権限不要の `Option+Tab` 切替、旧設定バックアップの一括取り込み（`.glideconfig` / WGestures / xGestures）は**永久無料**。滑らかスクロールやホイール押下・前後サイドボタン割当、四隅ホイール調整、アプリ別設定は**サブスクなしの買い切り Pro**（14日間返金保証付き）で永続解放されます。
+登録不要で Pro を 14 日間無料で試せます。自動課金はなく、既存の試用条件は変わりません。試用終了後も基本8方向・円形ジェスチャー、外付けマウスホイールの個別反転、全21種の画面分割、標準表示で画面収録権限不要の `Option+Tab` 切替、旧設定バックアップの一括取り込み（`.glideconfig` / WGestures / xGestures）は**永久無料**。滑らかスクロールやホイール押下・前後サイドボタン割当、四隅ホイール調整、アプリ別設定は**サブスクなしの買い切り Pro**（14日間返金保証付き）で永続解放されます。
+
+**新規購入** · 早割版（¥1,480 / 3 台）と Geek 版（¥2,980 / 5 台）は今後のメジャー更新をすべて含みます。通常版（¥1,980 / 3 台）は2年間のメジャー更新を含み、期間終了後も対象の最終バージョンを永続利用できます。購入済みの方の条件は変わりません。

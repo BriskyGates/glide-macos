@@ -6,7 +6,7 @@ description: Official guide for Glide for Mac — separate mouse wheel reversal,
 
 **Glide for Mac** is a lightweight, Apple-notarized native Swift utility (`25–50 MB` RAM, `< 0.1%` idle CPU) built for macOS external mouse and trackpad users on **macOS 13 Ventura through macOS 27**.
 
-Instead of stacking four separate menu-bar helpers plus a 300 MB+ vendor mouse driver, Glide brings four everyday workflows into a single quiet process:
+Instead of stacking four separate menu-bar helpers plus a vendor mouse driver, Glide brings four everyday workflows into a single quiet process:
 
 - **Independent Mouse Wheel Reversal & Smooth Scroll** — Flip your external USB or Bluetooth mouse wheel direction without reversing your MacBook Trackpad or Magic Mouse (free forever), plus silky sub-frame smooth scrolling in Pro.
 - **Right-Click & Trackpad Gestures** — Hold right-click and draw a quick stroke to go Back, close a tab, maximize a window, or open the window switcher. Normal quick right-clicks stay untouched.

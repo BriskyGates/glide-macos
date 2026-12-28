@@ -4,7 +4,7 @@ description: Set up independent mouse wheel reversal, 60Hz/120Hz smooth scroll, 
 
 # Scroll Reversal, Smooth Scroll & Side Buttons
 
-Open **Mouse & Scroll → Buttons & Scroll** in Glide Settings to configure how your external USB or Bluetooth mouse scrolls, clicks, and controls volume or display brightness—without installing a 300 MB+ vendor suite.
+Open **Mouse & Scroll → Buttons & Scroll** in Glide Settings to configure how your external USB or Bluetooth mouse scrolls, clicks, and controls volume or display brightness—without installing a vendor suite.
 
 ![Glide for Mac Mouse and Scroll settings](../.gitbook/assets/glide-mouse-scroll.png)
 

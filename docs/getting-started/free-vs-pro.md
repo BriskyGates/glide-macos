@@ -1,14 +1,14 @@
 ---
-description: Compare Glide's Free Forever Core tier vs. one-time lifetime Pro buyout, 14-active-day trial rules, device transfers, and 14-day refund policy.
+description: Compare Glide's Free Forever Core tier vs. one-time lifetime Pro buyout, 14-day trial rules, device transfers, and 14-day refund policy.
 ---
 
 # Free Core vs. Pro & Licensing
 
 Glide requires **no account sign-up**, asks for **no credit card to start**, and has **zero recurring subscriptions**.
 
-Every download starts with a **14-active-day full Pro trial**. Active-day counting means only days you actually open and use Glide on your Mac count toward the 14 days—weekends, travel days, or days your Mac stays closed never burn your trial.
+Try all Pro features free for **14 days**. No automatic charge. Existing installations keep their original trial terms.
 
-When your 14 active days finish, you are never locked out of your workflow: all **Free Core** features keep working indefinitely with zero nag popups.
+When the trial ends, **Free Core** features remain available indefinitely.
 
 ---
 
@@ -26,24 +26,24 @@ This breakdown matches the exact feature entitlements enforced inside the macOS 
 | **30 Built-In Protected Apps + Browser Web Canvas Smart Bypass + 7-Toggle Exclusions** | Included | Included |
 | **Local `.glideconfig` Backup & WGestures / xGestures One-Click Import** | Included | Included |
 | **Shell & AppleScript Custom Actions + Offline Local Voice Wake-Word** | Included | Included |
-| **Silky Smooth Mouse Scrolling** (60 Hz & 120 Hz displays, adjustable `0.5×–2.5×` speed) | 14 Active-Day Trial | Included |
-| **Wheel-Click & Thumb Side Buttons** (Middle, Back, Forward, Extra + Hold-to-Draw) | 14 Active-Day Trial | Included |
-| **4-Corner Screen Wheel Controls** (Volume & per-display DDC/CI brightness) | 14 Active-Day Trial | Included |
-| **Option-Drag Anywhere Window Move & Nearest-Edge Resize** | 14 Active-Day Trial | Included |
-| **Per-App Gesture Profiles** (distinct rules for Finder, Safari, Chrome, VS Code, etc.) | 14 Active-Day Trial | Included |
-| **Custom External Pointer Speed Multiplier** | 14 Active-Day Trial | Included |
-| **iCloud Drive Multi-Mac Config Sync** | 14 Active-Day Trial | Included |
+| **Silky Smooth Mouse Scrolling** (60 Hz & 120 Hz displays, adjustable `0.5×–2.5×` speed) | 14-day trial | Included |
+| **Wheel-Click & Thumb Side Buttons** (Middle, Back, Forward, Extra + Hold-to-Draw) | 14-day trial | Included |
+| **4-Corner Screen Wheel Controls** (Volume & per-display DDC/CI brightness) | 14-day trial | Included |
+| **Option-Drag Anywhere Window Move & Nearest-Edge Resize** | 14-day trial | Included |
+| **Per-App Gesture Profiles** (distinct rules for Finder, Safari, Chrome, VS Code, etc.) | 14-day trial | Included |
+| **Custom External Pointer Speed Multiplier** | 14-day trial | Included |
+| **iCloud Drive Multi-Mac Config Sync** | 14-day trial | Included |
 
 ---
 
 ## One-Time Lifetime Plans
 
-Every Pro license is a **one-time buyout** covering `v1.x` and **all future major version updates**, with an official PDF receipt/invoice suitable for personal or employer expense reimbursement:
+New purchases are one-time payments. Early Bird and Geek include all future major updates. Standard includes 2 years of major updates, after which you can keep the last eligible version forever. Existing purchases retain their original terms.
 
 | Plan | Devices | Pricing (USD / CNY) | Highlights |
 | :--- | :---: | :---: | :--- |
-| **Early-Bird Dual-Mac Lifetime** *(first 200 seats)* | Up to 2 Macs | **$9.90** (`¥49`) | All Pro features, lifetime updates, self-service device transfer |
-| **Personal Dual-Mac Lifetime** *(standard)* | Up to 2 Macs | **$14.90** (`¥68`) | All Pro features, lifetime updates, self-service device transfer |
+| **Early-Bird Lifetime (3 Macs)** *(first 200 seats)* | Up to 3 Macs | **$9.90** (`¥49`) | All Pro features, lifetime updates, self-service device transfer |
+| **Standard Personal** *(standard)* | Up to 3 Macs | **$14.90** (`¥68`) | All Pro features, 2 years of major updates, self-service device transfer |
 | **Geek 5-Mac Lifetime** *(multi-Mac / family / studio)* | Up to 5 Macs | **$24.90** (`¥118`) | All Pro features on 5 Macs, lifetime updates, priority hardware support |
 
 You can view live Early-Bird seat availability and purchase directly at [glidemac.com/en/#pricing](https://www.glidemac.com/en/?ref=gitbook#pricing).
