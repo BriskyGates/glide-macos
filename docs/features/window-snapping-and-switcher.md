@@ -1,5 +1,5 @@
 ---
-description: Master Glide's 21-layout window snapping (edge drag, strokes, and Magnet/Rectangle hotkeys), zero-Screen-Recording Option+Tab window switcher, and Option-Drag anywhere move and resize.
+description: Use 21-layout window snapping, Magnet/Rectangle shortcuts with IDE auto-yield, zero-Screen-Recording Option+Tab, and Option-Drag anywhere.
 ---
 
 # Window Snapping & Option+Tab Switcher

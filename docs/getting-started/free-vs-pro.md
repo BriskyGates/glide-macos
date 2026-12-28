@@ -1,5 +1,5 @@
 ---
-description: Transparent breakdown of Glide's Free Forever Core tier, 14-active-day full Pro trial, one-time lifetime buyout pricing, device transfers, and refund policy.
+description: Compare Glide's Free Forever Core tier vs. one-time lifetime Pro buyout, 14-active-day trial rules, device transfers, and 14-day refund policy.
 ---
 
 # Free Core vs. Pro & Licensing

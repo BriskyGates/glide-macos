@@ -1,5 +1,5 @@
 ---
-description: Step-by-step migration checklists for switching cleanly to Glide from WGestures, xGestures, MOS, Scroll Reverser, Rectangle, Magnet, AltTab, Logi Options+, and Razer Synapse.
+description: Step-by-step checklists for switching cleanly to Glide from WGestures, MOS, Scroll Reverser, Rectangle, Magnet, AltTab, Logi Options+, and Synapse.
 ---
 
 # Migrating from Other Mac Utilities

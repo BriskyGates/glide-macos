@@ -1,5 +1,5 @@
 ---
-description: Official user guide for Glide for Mac — separate external mouse scroll reversal, right-click mouse gestures, 21-layout window snapping, Option+Tab window switching, and driverless thumb side buttons in one lightweight native Swift app.
+description: Official guide for Glide for Mac — separate mouse wheel reversal, right-click gestures, 21-layout snapping, Option+Tab switcher, and thumb side buttons.
 ---
 
 # Overview & Quick Start

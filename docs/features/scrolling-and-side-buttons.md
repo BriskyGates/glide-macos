@@ -1,5 +1,5 @@
 ---
-description: Configure independent external mouse scroll reversal, silky smooth scrolling for 60Hz and 120Hz displays, driverless wheel-click and thumb side buttons, and 4-corner wheel volume/brightness controls.
+description: Set up independent mouse wheel reversal, 60Hz/120Hz smooth scroll, driverless wheel-click and thumb side buttons, and 4-corner wheel controls.
 ---
 
 # Scroll Reversal, Smooth Scroll & Side Buttons

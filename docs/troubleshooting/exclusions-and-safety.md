@@ -1,5 +1,5 @@
 ---
-description: How Glide protects 3D, CAD, remote desktop, browser canvas apps, and macOS games with 30 built-in exclusions, 7 per-app toggles, emergency shortcuts, and local/iCloud backups.
+description: Protect 3D, CAD, VM, web canvas, and game apps with 30 built-in exclusions, 7 per-app toggles, emergency shortcuts, and local or iCloud backups.
 ---
 
 # App Exclusions, Web Canvas & Safety Controls

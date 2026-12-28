@@ -1,5 +1,5 @@
 ---
-description: Complete guide to Glide's right-click and trackpad stroke gestures, default global gesture cheat sheet, per-app profiles, 0.2s hold compass, and built-in Practice Studio.
+description: Guide to Glide's right-click and trackpad gestures, 21 default strokes, per-app profiles, 0.2s hold compass, and built-in Practice Studio.
 ---
 
 # Mouse & Trackpad Gestures

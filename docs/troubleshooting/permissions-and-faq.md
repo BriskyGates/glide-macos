@@ -1,5 +1,5 @@
 ---
-description: Clear explanation of macOS Accessibility and Input Monitoring permissions, local-first privacy architecture, step-by-step troubleshooting, free browser mouse diagnostic tools, and clean uninstallation.
+description: macOS Accessibility and Input Monitoring explained, local-first privacy, troubleshooting steps, 6 free browser mouse tools, and clean uninstall.
 ---
 
 # Permissions, Privacy & Troubleshooting FAQ
