@@ -33,10 +33,10 @@ Glide is signed with an Apple Developer ID certificate, notarized by Apple, and 
 
 ### Option 1: Direct Download (Apple-Notarized DMG)
 
-Download the latest release (`v1.1.67`) from [glidemac.com/en](https://www.glidemac.com/en/?ref=gitbook):
+Download the latest release (`v1.1.68`) from [glidemac.com/en](https://www.glidemac.com/en/?ref=gitbook):
 
-- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `6.8 MB`**: [Glide_v1.1.67_arm64.dmg](https://www.glidemac.com/downloads/Glide_v1.1.67_arm64.dmg)
-- **All-Macs Build (Intel & Apple Silicon Universal) — `13.9 MB`**: [Glide_v1.1.67_universal.dmg](https://www.glidemac.com/downloads/Glide_v1.1.67_universal.dmg)
+- **Mac with M-Series Chip (`M1` / `M2` / `M3` / `M4` · Apple Silicon) — `6.8 MB`**: [Glide_v1.1.68_arm64.dmg](https://www.glidemac.com/downloads/Glide_v1.1.68_arm64.dmg)
+- **All-Macs Build (Intel & Apple Silicon Universal) — `13.9 MB`**: [Glide_v1.1.68_universal.dmg](https://www.glidemac.com/downloads/Glide_v1.1.68_universal.dmg)
 
 > **Not sure which Mac you have?** Click the Apple menu (``) → **About This Mac**. If the Chip line says Apple M1–M4, use the `6.8 MB` M-Series build. On an Intel Mac (or if unsure), use the All-Macs Universal build.
 
@@ -44,16 +44,16 @@ Download the latest release (`v1.1.67`) from [glidemac.com/en](https://www.glide
 2. Launch **Glide** from Applications (avoid running it directly from the mounted disk image so macOS preserves permissions across updates).
 3. Follow the prompt to grant **Accessibility** permission in System Settings.
 
-You can optionally verify the `v1.1.67` SHA-256 checksums in Terminal:
+You can optionally verify the `v1.1.68` SHA-256 checksums in Terminal:
 
 ```bash
 # Apple Silicon (arm64)
-# Expected: 13e240b75f3d64df2507e4fa722dbf3ca1bdc5654d5b16159c867e4988d82a20
-shasum -a 256 ~/Downloads/Glide_v1.1.67_arm64.dmg
+# Expected: fc680d0a7305dd3b01910d1ffa988aeaec26f003a4de4eb7c12f6f3d988986b8
+shasum -a 256 ~/Downloads/Glide_v1.1.68_arm64.dmg
 
 # Universal (Intel + Apple Silicon)
-# Expected: 1dac10c6e51ba07e0948901c016c3775de2e26f3d102552005f710339857bbe7
-shasum -a 256 ~/Downloads/Glide_v1.1.67_universal.dmg
+# Expected: 19ed96c7dbe188022f30dfc6b2368c36139c2ff016ba598443273955678e4fdb
+shasum -a 256 ~/Downloads/Glide_v1.1.68_universal.dmg
 ```
 
 ### Option 2: Homebrew Cask
