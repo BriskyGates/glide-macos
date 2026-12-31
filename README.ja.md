@@ -4,10 +4,10 @@
 
 > **4〜5本のMac常駐アプリを1つの軽量ネイティブアプリ（常駐メモリ `25–50 MB`・待機CPU `< 0.1%`）に統合：** 右ドラッグ＆トラックパッドジェスチャー（**3秒お試しの練習パッド**内蔵） ＋ 外付けマウスのみのホイール個別反転＆滑らかスクロール（60Hz / 120Hz モニター両対応） ＋ 21種類の画面分割＆画面収録権限不要の `⌥+Tab` ウィンドウ切替 ＋ メーカー製ドライバ不要で使えるホイール押下＆親指の前後サイドボタン。
 
-## ダウンロードと導入方法（v1.1.70 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
+## ダウンロードと導入方法（v1.1.71 · macOS 13 Ventura – macOS 15 Sequoia / 26 Tahoe 対応）
 
-- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `7.0 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.70_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.70_arm64.dmg)（SHA-256: `5ed2916c03c0e4e20119fea005dff425b6709a8b9f11aea9184175af5066b503`）
-- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `14.3 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.70_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.70_universal.dmg)（SHA-256: `33bec7089fb263322b9ef840e62fb25e032288706c925ce09b0c614330fcd77c`）
+- **Mシリーズチップ軽量版（M1–M4 搭載 Mac / Apple Silicon）— `7.1 MB`（Apple 公式セキュリティ認証済・警告なしですぐ起動（Developer ID 公証 & Ed25519 署名検証））**：[`Glide_v1.1.71_arm64.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.71_arm64.dmg)（SHA-256: `a245a4dc027e41e106104d8552f9c4d8c0facd4794778681c0ed1156c97604a0`）
+- **全 Mac 対応版（Intel・M1–M4 両対応 / Universal）— `14.3 MB`** *（お使いの Mac の型番が不明な場合はこちら）*：[`Glide_v1.1.71_universal.dmg`](https://www.glidemac.com/downloads/Glide_v1.1.71_universal.dmg)（SHA-256: `e9ef47e42d87767ed18f8d550a5e6ada8a8a178f2d06268a8304c1149391392f`）
 - **Homebrew Cask 導入**：`brew install --cask briskygates/tap/glide`
 - **ターミナル1行導入・設定を保ったまま安全更新**：`curl -fsSL https://glidemac.com/install.sh | bash`
 
@@ -36,7 +36,7 @@
 - **[Glide vs BetterMouse](https://www.glidemac.com/ja/vs/bettermouse/)** · **[Glide vs LinearMouse](https://www.glidemac.com/ja/vs/linearmouse/)**
 - **[Mac マウス＆トラックパッドジェスチャー比較：Glide vs BetterTouchTool・MacGesture・WGestures](https://www.glidemac.com/ja/vs/wgestures-bettertouchtool/)**
 - **[公式 `.glidepack` ジェスチャーレシピ](https://www.glidemac.com/ja/presets/)** · **[プレスキット＆レビュー用コード](https://www.glidemac.com/ja/press/)**（[ZIP 一括DL](https://www.glidemac.com/press/glide-press-kit.zip)） · **[クリエイター紹介プログラム](https://www.glidemac.com/ja/affiliates/)**
-- **[更新履歴・リリースノート一覧（全 71 バージョン · 最新 v1.1.70）](https://www.glidemac.com/ja/changelog/#v1.1.70)**
+- **[更新履歴・リリースノート一覧（全 72 バージョン · 最新 v1.1.71）](https://www.glidemac.com/ja/changelog/#v1.1.71)**
 - **[端末内完結のプライバシー設計・利用規約・14日間全額返金保証](https://www.glidemac.com/ja/privacy/)**
 
 ## 無料プランと買い切りライセンス
